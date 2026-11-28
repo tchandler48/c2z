@@ -4964,6 +4964,85 @@ if_end7_7:
        write_remark();
        strcpy(trace_1, "c2z_if if_case_7 #107");
        trace_rec_3();
+
+       snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+       strcpy(if_sv_tag, "L");
+       strcat(if_sv_tag, wk_strg);
+
+       if(if_ct_1 == 0)
+       {
+         strcpy(if_lb_1, if_sv_tag);
+         if_ct_1 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_2 == 0)
+       {
+         strcpy(if_lb_2, if_sv_tag);
+         if_ct_2 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_3 == 0)
+       {
+         strcpy(if_lb_3, if_sv_tag);
+         if_ct_3 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_4 == 0)
+       {
+         strcpy(if_lb_4, if_sv_tag);
+         if_ct_4 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_5 == 0)
+       {
+         strcpy(if_lb_5, if_sv_tag);
+         if_ct_5 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_6 == 0)
+       {
+         strcpy(if_lb_6, if_sv_tag);
+         if_ct_6 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_7 == 0)
+       {
+         strcpy(if_lb_7, if_sv_tag);
+         if_ct_7 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_8 == 0)
+       {
+         strcpy(if_lb_8, if_sv_tag);
+         if_ct_8 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_9 == 0)
+       {
+         strcpy(if_lb_9, if_sv_tag);
+         if_ct_9 = 1;
+         goto if_end7_77;
+       }
+
+       if(if_ct_10 == 0)
+       {
+          strcpy(if_lb_10, if_sv_tag);
+          if_ct_10 = 1;
+          goto if_end7_77;
+       }
+    
+if_end7_77:
+
+      wif_ct++;
+
      }
 
       if (operand_1 == 2) 

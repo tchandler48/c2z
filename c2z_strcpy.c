@@ -835,11 +835,11 @@ void c2_str_1(int str1, int str4)
     strcpy(trace_1, "c2z_strcpy c2_str_1 #100");
     trace_rec_3();
     
-    strcpy(a_string, "         LARL  R8,C370B1");
+    strcpy(a_string, "         LARL  R8,C370EOF");
     src_line();
     strcpy(trace_1, "c2z_strcpy c2_str_1 #101");
     trace_rec_3();
-    work_use_ct[52]++;
+    work_use_ct[74]++;
 
     strcpy(a_string, "         MVC   ");
     strcat(a_string, "0(");

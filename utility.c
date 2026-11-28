@@ -3,8 +3,9 @@ int get_upper(int pi, int stlen)
 {
   char ch;
   
+  pi++;
   ch = p_string[pi];
-  while((isupper(ch) == 0) && (pi < stlen))
+  while((!isupper(ch) == 0) && (pi < stlen))
   {
     pi++;
     ch = p_string[pi];

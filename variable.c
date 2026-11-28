@@ -14,6 +14,8 @@ void parse_let()
   int ivalue;
   int ab_code;
 
+printf("Start parse_let p_string = %s\n",p_string);
+
   stlen = strlen(p_string);
   pi = e_pos;
   pi = get_alpha(pi, stlen);
@@ -46,8 +48,12 @@ void parse_let()
     ndx++;
   }
 
+printf("parse_let ndx = %d\n",ndx);
+printf("parse_let imax_vars = %d\n",imax_vars);
+
   if(ndx == imax_vars)
   {
+    printf("parse_let vi_pos = %d\n",vi_pos);
     ndx = vi_pos;
     if(vflag == 0)
     {
@@ -69,8 +75,6 @@ void parse_let()
     pi++;
     pi = iswhite(pi);
     ch = p_string[pi];
-    pi = get_digit(pi, stlen);
-    ch = p_string[pi];
     vi_pos = 0;
  
     while((isdigit(ch) != 0) && (vi_pos <= 5))
@@ -81,13 +85,10 @@ void parse_let()
       ch = p_string[pi];
     }
     cvalue[vi_pos] = '\0';
+printf("parse_let cvalue = %s\n",cvalue);
     ivalue = atoi(cvalue);
+printf("parse_let ivalue = %d\n",ivalue);
     iv_stack[ndx] = ivalue;
-  }
-  else
-  {
-    ab_code = 0;
-    a_bort(ab_code,x);
   }
 }
 

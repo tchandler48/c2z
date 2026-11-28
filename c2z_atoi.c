@@ -1433,8 +1433,9 @@ void c2_atoi(void)
         }
       }
     }
+                   
 
-    strcpy(a_string, "         LARL  2,");
+    strcpy(a_string, "         LARL  R2,");
     strcat(a_string, field2a);
     strcpy(wk_remark, " ");
     strcat(wk_remark, field2);
@@ -1443,7 +1444,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #6");
     trace_rec_3();
 
-    strcpy(a_string, "         LARL  3,");
+    strcpy(a_string, "         LARL  R3,");
     strcat(a_string, field1a);
     strcpy(wk_remark, " ");
     strcat(wk_remark, field1);
@@ -1457,7 +1458,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #8");
     trace_rec_3();
 
-    strcpy(a_string, "         CLI   1(2),C' '       Is 2nd byte a space? (1 digit)");
+    strcpy(a_string, "         CLI   1(R2),X'00'       Is 2nd byte a space? (1 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #9");
     trace_rec_3();
@@ -1472,10 +1473,10 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #10");
     trace_rec_3();
 
-    strcpy(a_string, "         CLI   2(2),C' '       Is 3nd byte a space? (2 digit)");
+    strcpy(a_string, "         CLI   2(R2),X'00'       Is 3nd byte a space? (2 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #11");
-    trace_rec_3();
+    trace_rec_3(); 
  
     strcpy(a_string, "         JE    ");
     strcat(a_string, "L");
@@ -1487,7 +1488,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #12");
     trace_rec_3();
 
-    strcpy(a_string, "         CLI   3(2),C' '       Is 3nd byte a space? (3 digit)");
+    strcpy(a_string, "         CLI   3(R2),X'00'       Is 3nd byte a space? (3 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #12");
     trace_rec_3();
@@ -1502,7 +1503,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #13");
     trace_rec_3();
     
-    strcpy(a_string, "         CLI   4(2),C' '       Is 4nd byte a space? (4 digit)");
+    strcpy(a_string, "         CLI   4(R2),X'00'       Is 4nd byte a space? (4 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #14");
     trace_rec_3();
@@ -1517,7 +1518,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #15");
     trace_rec_3();
 
-    strcpy(a_string, "         CLI   5(2),C' '       Is 5nd byte a space? (5 digit)");
+    strcpy(a_string, "         CLI   5(R2),X'00'       Is 5nd byte a space? (5 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #16");
     trace_rec_3();
@@ -1532,7 +1533,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #17");
     trace_rec_3();
 
-    strcpy(a_string, "         CLI   6(2),C' '       Is 6nd byte a space? (6 digit)");
+    strcpy(a_string, "         CLI   6(R2),X'00'       Is 6nd byte a space? (6 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #18");
     trace_rec_3();
@@ -1547,7 +1548,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #19");
     trace_rec_3();
 
-    strcpy(a_string, "         CLI   7(2),C' '       Is 7nd byte a space? (7 digit)");
+    strcpy(a_string, "         CLI   7(R2),X'00'       Is 7nd byte a space? (7 digit)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #20");
     trace_rec_3();
@@ -1562,7 +1563,7 @@ void c2_atoi(void)
     strcpy(trace_1, "c2z_atoi c2_atoi #21");
     trace_rec_3();
 
-    strcpy(a_string, "         PACK  0(6,3),0(8,2)");
+    strcpy(a_string, "         PACK  0(6,R3),0(7,R2)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #22");
     trace_rec_3();
@@ -1582,7 +1583,7 @@ void c2_atoi(void)
     strcat(a_string, wk_strg);
     strcat(a_string, "A");
     check_length();
-    strcat(a_string, "PACK  0(6,3),0(1,2)");
+    strcat(a_string, "PACK  0(6,3),0(1,R2)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #24");
     trace_rec_3();
@@ -1602,7 +1603,7 @@ void c2_atoi(void)
     strcat(a_string, wk_strg);
     strcat(a_string, "B");
     check_length();
-    strcat(a_string, "PACK  0(6,3),0(2,2)");
+    strcat(a_string, "PACK  0(6,3),0(2,R2)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #26");
     trace_rec_3();
@@ -1622,7 +1623,7 @@ void c2_atoi(void)
     strcat(a_string, wk_strg);
     strcat(a_string, "C");
     check_length();
-    strcat(a_string, "PACK  0(6,3),0(3,2)");
+    strcat(a_string, "PACK  0(6,3),0(3,R2)");
     src_line();
     strcpy(trace_1, "c2z_atoi c2_atoi #28");
     trace_rec_3();

@@ -9675,12 +9675,12 @@ wh_end10:
       strcat(a_string, wk_strg);
       strcat(a_string, "B2");
       check_length();
-      strcat(a_string, "EQU    *");
+      strcat(a_string, "EQU  *");
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #62");
       trace_rec_3();
 
-      strcpy(a_string, "         CLFI   R2,X'D1'");
+      strcpy(a_string, "         CLFI  R2,X'D1'");
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #63");
       trace_rec_3();
@@ -9697,7 +9697,7 @@ wh_end10:
       strcpy(trace_1, "c2z_while c2_while_10 #64");
       trace_rec_3();
 
-      strcpy(a_string, "         CLFI   R2,X'D9'");
+      strcpy(a_string, "         CLFI  R2,X'D9'");
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #65");
       trace_rec_3();
@@ -9731,12 +9731,12 @@ wh_end10:
       strcat(a_string, wk_strg);
       strcat(a_string, "B3");
       check_length();
-      strcat(a_string, "EQU    *");
+      strcat(a_string, "EQU   *");
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #68");
       trace_rec_3();
 
-      strcpy(a_string, "         CLFI   R2,X'E2'");
+      strcpy(a_string, "         CLFI  R2,X'E2'");
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #69");
       trace_rec_3();
@@ -9753,7 +9753,7 @@ wh_end10:
       strcpy(trace_1, "c2z_while c2_while_10 #70");
       trace_rec_3();
 
-      strcpy(a_string, "         CLFI   R2,X'E9'");
+      strcpy(a_string, "         CLFI  R2,X'E9'");
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #71");
       trace_rec_3();
@@ -9777,52 +9777,35 @@ wh_end10:
       check_length();
       strcat(a_string, "DS    0H");
       strcpy(wk_remark, " ");
-      strcat(wk_remark, " invalid");
+      strcat(wk_remark, " valid");
       strcat(wk_remark, " */");
       write_remark();
       strcpy(trace_1, "c2z_while c2_while_10 #73");
       trace_rec_3();
 
-      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
-      strcpy(a_string, "L");
-      strcat(a_string, wk_strg);
-      strcat(a_string, "IV");
-      check_length();
-      strcat(a_string, "DS    0H");
+      strcpy(a_string, "         LARL  R9,");
+      strcat(a_string, field3a);
       strcpy(wk_remark, " ");
-      strcat(wk_remark, " invalid");
+      strcat(wk_remark, field3);
       strcat(wk_remark, " */");
       write_remark();
-      strcpy(trace_1, "c2z_while c2_while_10 #74");
+      strcpy(trace_1, "c2z_while c2_while_10 #75");
       trace_rec_3();
-    }
-
-    strcpy(a_string, "         LARL  R9,");
-    strcat(a_string, field3a);
-    strcpy(wk_remark, " ");
-    strcat(wk_remark, field3);
-    strcat(wk_remark, " */");
-    write_remark();
-    strcpy(trace_1, "c2z_while c2_while_10 #75");
-    trace_rec_3();
    
-    strcpy(a_string, "         LARL  R8,");
-    strcat(a_string, field7a);
-    strcpy(wk_remark, " ");
-    strcat(wk_remark, field7);
-    strcat(wk_remark, " */");
-    write_remark();
-    strcpy(trace_1, "c2z_while c2_while_10 #76");
-    trace_rec_3();
+      strcpy(a_string, "         LARL  R8,");
+      strcat(a_string, field7a);
+      strcpy(wk_remark, " ");
+      strcat(wk_remark, field7);
+      strcat(wk_remark, " */");
+      write_remark();
+      strcpy(trace_1, "c2z_while c2_while_10 #76");
+      trace_rec_3();
     
-    strcpy(a_string, "         CP    0(6,R9),0(6,R8)");
-    src_line();
-    strcpy(trace_1, "c2z_while c2_while_10 #77");
-    trace_rec_3();
+      strcpy(a_string, "         CP    0(6,R9),0(6,R8)");
+      src_line();
+      strcpy(trace_1, "c2z_while c2_while_10 #77");
+      trace_rec_3();
 
-    
-    if (operand_3 == 6) 
-    {
       strcpy(a_string, "         JLE   L");
       snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
       strcat(a_string, wk_strg);
@@ -9838,6 +9821,71 @@ wh_end10:
       src_line();
       strcpy(trace_1, "c2z_while c2_while_10 #79");
       trace_rec_3();
+
+      strcpy(a_string, "         J     L");
+      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+      strcat(a_string, wk_strg);
+      strcat(a_string, "CC");
+      src_line();
+      strcpy(trace_1, "c2z_while c2_while_10 #79");
+      trace_rec_3();
+
+      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+      strcpy(a_string, "L");
+      strcat(a_string, wk_strg);
+      strcat(a_string, "IV");
+      check_length();
+      strcat(a_string, "DS    0H");
+      strcpy(wk_remark, " ");
+      strcat(wk_remark, " invalid");
+      strcat(wk_remark, " */");
+      write_remark();
+      strcpy(trace_1, "c2z_while c2_while_10 #74");
+      trace_rec_3();
+
+      strcpy(a_string, "         J     L");
+      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+      strcat(a_string, wk_strg);
+      strcat(a_string, "E");
+      src_line();
+      strcpy(trace_1, "c2z_while c2_while_10 #79");
+      trace_rec_3();
+
+      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+      strcpy(a_string, "L");
+      strcat(a_string, wk_strg);
+      strcat(a_string, "CC");
+      check_length();
+      strcat(a_string, "DS    0H");
+      src_line();
+      strcpy(trace_1, "c2z_while c2_while_10 #74");
+      trace_rec_3();
+
+
+    }
+
+
+    
+    if (operand_3 == 6) 
+    {
+/*
+      strcpy(a_string, "         JLE   L");
+      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+      strcat(a_string, wk_strg);
+      strcat(a_string, "E");
+      src_line();
+      strcpy(trace_1, "c2z_while c2_while_10 #78");
+
+      trace_rec_3();
+      
+      strcpy(a_string, "         JLH   L");
+      snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+      strcat(a_string, wk_strg);
+      strcat(a_string, "E");
+      src_line();
+      strcpy(trace_1, "c2z_while c2_while_10 #79");
+      trace_rec_3();
+*/
     }
 
     if(wh_ct_1 == 0)

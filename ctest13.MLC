@@ -49,195 +49,469 @@ CONTINUE  DS     0H                                                     0000015
           MVC    0(L'&SOURCE,R6),0(R8)                                  0000049
           MEND                                                          0000050
 *                                                                       0000051
-ctest13  CSECT                                                          0000052
-         STM   R14,R12,12(R13)                                          0000053
-         LARL  R2,SAVEAREA                                              0000054
-         ST    R13,4(,R2)                                               0000055
-         ST    R2,8(,R13)                                               0000056
-         LR    R13,R2                                                   0000057
-         GUAML WINDOW,TITLE,'c2z V1.0'                                  0000058
-         JLU   START                    /* Ln#- 0 R5 parm lg */         0000059
-         DS    0H                              /* c2z gen variable  */  0000060
-GETFLGS  EQU   B'10000000'                     /* c2z gen variable  */  0000061
-WTOINP   DS    0H                                                       0000062
-         LARL  4,GETFLGS                                                0000063
-         SLL   4,24                                                     0000064
-         OR    11,4                                                     0000065
-         TGETL  (R11),(R10),R                                           0000066
-         PR                                                             0000067
-*********************************************************               0000068
-*  open/close macro code goes here                      *               0000069
-*********************************************************               0000070
-*                                                                       0000071
-*                                                                       0000072
-C370END  DS    0H                                                       0000073
-         SUBEXIT                                                        0000074
+ctest13  SUBENTRY                                                       0000052
+         GUAML WINDOW,TITLE,'c2z V1.0'                                  0000053
+         JLU   START                    /* Ln#- 0 R5 parm lg */         0000054
+         DS    0H                              /* c2z gen variable  */  0000055
+GETFLGS  EQU   B'10000000'                     /* c2z gen variable  */  0000056
+WTOINP   DS    0H                                                       0000057
+         LARL  4,GETFLGS                                                0000058
+         SLL   4,24                                                     0000059
+         OR    11,4                                                     0000060
+         TGETL  (R11),(R10),R                                           0000061
+         PR                                                             0000062
+*********************************************************               0000063
+*  open/close macro code goes here                      *               0000064
+*********************************************************               0000065
+*                                                                       0000066
+*                                                                       0000067
+C370END  DS    0H                                                       0000068
+         SUBEXIT                                                        0000069
+******************************************************************      0000070
+*                                                                *      0000071
+* STATIC STORAGE AREA FOR CSECT - NO BASE REG REQUIRED.          *      0000072
+*                               - LARL ADDRESSING IS USED        *      0000073
+*                                                                *      0000074
 ******************************************************************      0000075
-*                                                                *      0000076
-* STATIC STORAGE AREA FOR CSECT - NO BASE REG REQUIRED.          *      0000077
-*                               - LARL ADDRESSING IS USED        *      0000078
-*                                                                *      0000079
-******************************************************************      0000080
-******************************************************************      0000081
-*                                                                *      0000082
-* CODE AREA FOR CSECT -DOESN'T REQUIRE BASE REGISTER COVERAGE    *      0000083
-*                     -USE RELATIVE BRANCHES HERE                *      0000084
-*                     -DON'T CODE LITERALS HERE                  *      0000085
-*                                                                *      0000086
-******************************************************************      0000087
-START    DS    0H                                                       0000088
-         LARL  R8,C37F2                 /* Ln#- 4 abc */                0000089
-         MVI   0(R8),C' '                                               0000090
-         MVC   1(L'C37F2-1,R8),0(R8)                                    0000091
-         LARL  R8,C37F3                 /* Ln#- 5 x */                  0000092
-         LARL  R7,C370ZERO              /* Ln#- 5 C370ZERO */           0000093
-         ZAP   0(6,R8),0(6,R7)                                          0000094
-*                                                                       0000095
-         MVC2  C370WTOB,L10                                             0000096
-         LARL  R11,C370WTOB                                             0000097
-         LHI   R10,25                                                   0000098
-         TPUTL (R11),(R10),R,ASIS                                       0000099
-         XC    0(75,R11),0(R11)                                         0000100
-*                                                                       0000101
-         LARL  R9,C37F2                 /* Ln#- 11 abc */               0000102
-         LARL  R8,C370B1                                                0000103
-         MVC   0(1,R9),0(R8)                                            0000104
-         MVC   1(9,R9),0(R9)                                            0000105
-         LARL  R9,C37F2                 /* Ln#- 11 abc */               0000106
-         LARL  R8,C37F5                                                 0000107
-         MVC   0(5,R9),0(R8)                                            0000108
-         LARL  R9,C37F2                 /* Ln#- 11 abc */               0000109
-         LARL  R8,C370EOF                                               0000110
-         MVC   6(1,R9),0(R8)                                            0000111
+******************************************************************      0000076
+*                                                                *      0000077
+* CODE AREA FOR CSECT -DOESN'T REQUIRE BASE REGISTER COVERAGE    *      0000078
+*                     -USE RELATIVE BRANCHES HERE                *      0000079
+*                     -DON'T CODE LITERALS HERE                  *      0000080
+*                                                                *      0000081
+******************************************************************      0000082
+START    DS    0H                                                       0000083
+         LARL  R8,C37F2                 /* Ln#- 4 abc */                0000084
+         MVI   0(R8),C' '                                               0000085
+         MVC   1(L'C37F2-1,R8),0(R8)                                    0000086
+         LARL  R8,C37F3                 /* Ln#- 5 x */                  0000087
+         LARL  R7,C370ZERO              /* Ln#- 5 C370ZERO */           0000088
+         ZAP   0(6,R8),0(6,R7)                                          0000089
+         LARL  R8,C37F4                 /* Ln#- 6 z */                  0000090
+         LARL  R7,C370ZERO              /* Ln#- 6 C370ZERO */           0000091
+         ZAP   0(6,R8),0(6,R7)                                          0000092
+*                                                                       0000093
+         MVC2  C370WTOB,L11                                             0000094
+         LARL  R11,C370WTOB                                             0000095
+         LHI   R10,25                                                   0000096
+         TPUTL (R11),(R10),R,ASIS                                       0000097
+         XC    0(75,R11),0(R11)                                         0000098
+*                                                                       0000099
+         LARL  R9,C37F2                 /* Ln#- 13 abc */               0000100
+         LARL  R8,C370EOF                                               0000101
+         MVC   0(1,R9),0(R8)                                            0000102
+         MVC   1(9,R9),0(R9)                                            0000103
+         LARL  R9,C37F2                 /* Ln#- 13 abc */               0000104
+         LARL  R8,C37F6                                                 0000105
+         MVC   0(1,R9),0(R8)                                            0000106
+         LARL  R9,C37F2                 /* Ln#- 13 abc */               0000107
+         LARL  R8,C370EOF                                               0000108
+         MVC   2(1,R9),0(R8)                                            0000109
+* ==========================================================            0000110
+* 2. IDENTIFY INPUT LENGTH PACK INDIVIDUALLY (7 DIGITS)                 0000111
 * ==========================================================            0000112
-* 2. IDENTIFY INPUT LENGTH PACK INDIVIDUALLY (7 DIGITS)                 0000113
-* ==========================================================            0000114
-         LARL  2,C37F2                  /* Ln#- 12 str */               0000115
-         LARL  3,C37F3                  /* Ln#- 12 x */                 0000116
-* Check where the trailing space starts                                 0000117
-         CLI   1(2),C' '       Is 2nd byte a space? (1 digit)           0000118
-         JE    L12A        PACK1                                        0000119
-         CLI   2(2),C' '       Is 3nd byte a space? (2 digit)           0000120
-         JE    L12B        PACK2                                        0000121
-         CLI   3(2),C' '       Is 3nd byte a space? (3 digit)           0000122
-         JE    L12C        PACK3                                        0000123
-         CLI   4(2),C' '       Is 4nd byte a space? (4 digit)           0000124
-         JE    L12D        PACK4                                        0000125
-         CLI   5(2),C' '       Is 5nd byte a space? (5 digit)           0000126
-         JE    L12E        PACK5                                        0000127
-         CLI   6(2),C' '       Is 6nd byte a space? (6 digit)           0000128
-         JE    L12F        PACK6                                        0000129
-         CLI   7(2),C' '       Is 7nd byte a space? (7 digit)           0000130
-         JE    L12G        PACK7                                        0000131
-         PACK  0(6,3),0(8,2)                                            0000132
-         J     L12Z        FINISHED                                     0000133
-L12A     PACK  0(6,3),0(1,2)                                            0000134
-         J     L12Z        FINISHED                                     0000135
-L12B     PACK  0(6,3),0(2,2)                                            0000136
-         J     L12Z        FINISHED                                     0000137
-L12C     PACK  0(6,3),0(3,2)                                            0000138
-         J     L12Z        FINISHED                                     0000139
-L12D     PACK  0(6,3),0(4,2)                                            0000140
-         J     L12Z        FINISHED                                     0000141
-L12E     PACK  0(6,3),0(5,2)                                            0000142
-         J     L12Z        FINISHED                                     0000143
-L12F     PACK  0(6,3),0(6,2)                                            0000144
-         J     L12Z        FINISHED                                     0000145
-L12G     PACK  0(6,3),0(7,2)                                            0000146
-L12Z     DS    0H                                                       0000147
-*                                                                       0000148
-         LARL  R4,OUTBIG0                                               0000149
-         LARL  R5,EDMASK                                                0000150
-         MVC   0(15,R4),0(R5)                                           0000151
-         LARL  R4,OUTBIG0                                               0000152
-         LARL  R5,C37F3                                                 0000153
-         ED    0(15,R4),0(R5)                                           0000154
-         LARL  R9,C370WTOB                                              0000155
-         LARL  R8,OUTBIG0                                               0000156
-         MVC   0(15,R9),0(R8)                                           0000157
-         AHI   R10,15                                                   0000158
-         TPUTL (R9),(R10),R,ASIS                                        0000159
-         XC    0(75,R11),0(R11)                                         0000160
-*                                                                       0000161
-         MVC2  C370WTOB,L15                                             0000162
-         LARL  R11,C370WTOB                                             0000163
-         LHI   R10,24                                                   0000164
-         TPUTL (R11),(R10),R,ASIS                                       0000165
-         XC    0(75,R11),0(R11)                                         0000166
-C370EXIT DS    0H                                                       0000167
-         LARL  R11,INBUF                                                0000168
-         LHI   R10,L'INBUF                                              0000169
-         LR    R1,R11                                                   0000170
-         OILH  R1,X'8000'                                               0000171
-         LR    R0,R10                                                   0000172
-         SVC   93                                                       0000173
-         SUBEXIT                                                        0000174
-*                                                                       0000175
-*                                                                       0000176
-         EQUREGS                                                        0000177
-*                                                                       0000178
-         DS    0H                              /* /* c2a gen variable   0000179
-OUTBIG0  DS    CL15                            /* /* c2a gen variable   0000180
-         DS    0H                              /* /* c2a gen variable   0000181
-EDMASK   DC    X'40'                           /* /* c2a gen variable   0000182
-         DC    X'20',X'20'                     /* /* c2a gen variable   0000183
-         DC    X'6B'                           /* /* c2a gen variable   0000184
-         DC    X'20',X'20',X'20'               /* /* c2a gen variable   0000185
-         DC    X'6B'                           /* /* c2a gen variable   0000186
-         DC    X'20',X'20',X'20'               /* /* c2a gen variable   0000187
-         DC    X'6B'                           /* /* c2a gen variable   0000188
-         DC    X'20',X'21'                     /* /* c2a gen variable   0000189
-         DC    X'20'                           /* /* c2a gen variable   0000190
-         DC    X'C3D9'                         /* /* c2a gen variable   0000191
-         DS    0H                              /* /* c2a gen variable   0000192
-*                                                                       0000193
-* Character Literals                                                    0000194
-*                                                                       0000195
-C37F5    DC    C'12345'                                                 0000196
-         DS    0H                                                       0000197
-*                                                                       0000198
-C37F3    DC    PL6'0'                /* x  */                           0000199
-argc     DC    PL6'0'                /* argc  */                        0000200
-NULL     DC    PL6'-1'               /* NULL  */                        0000201
-         DS    0H                                                       0000202
-*                                                                       0000203
-* Global Variables                                                      0000204
-*                                                                       0000205
-L10      DC    C'ctest13 test atoi program'                             0000206
-         DS    0H                                                       0000207
-L13      DC    C'x = '                                                  0000208
-         DS    0H                                                       0000209
-L15      DC    C'ctest13 end atoi program'                              0000210
-         DS    0H                                                       0000211
-         DS    0H                                                       0000212
-*                                                                       0000213
-*                                                                       0000214
-C37F2    DC    CL10' '                                                  0000215
-argv     DC    CL32' '                                                  0000216
-*                                                                       0000217
-* Local Variables                                                       0000218
-*                                                                       0000219
-         DS    0H                                                       0000220
-*                                                                       0000221
-         LTORG                                                          0000222
-         DS    0F                                                       0000223
-SAVEAREA DS    F                               /* c2z gen variable  */  0000224
-         DS    0H                                                       0000225
-INBUF    DC    CL70' '                                                  0000226
-         DS    0H                              /* c2z gen variable  */  0000227
-C370ZERO DC    PL6'0'                          /* c2z gen variable  */  0000228
-         DS    0H                              /* c2z gen variable  */  0000229
-C370B1   DC    C' '                            /* c2z gen variable  */  0000230
-         DS    0H                              /* c2z gen variable  */  0000231
-C370EOF  DC    X'0'                            /* c2z gen variable  */  0000232
-*                                                                       0000233
-         DS    0H                              /* c2z gen variable  */  0000234
-C370WTO  DC    AL2(C370WTOE-*,0)               /* c2z gen variable  */  0000235
-C370WTOB DC    CL78' '                         /* c2z gen variable  */  0000236
-C370WTOE EQU   *                               /* c2z gen variable  */  0000237
-C370WTOL EQU   *-C370WTOB                      /* c2z gen variable  */  0000238
-*                                                                       0000239
-*                                                                       0000240
-         TN3270 SYMBOLS DEFINE TN3290 CONTROL AND ATTRIBUTE CODES       0000241
-         GUAM   SYMBOLS DEFINE GUI MCS, SCREEN, AND GRAPH CODES         0000242
-         END                                                            0000243
+         LARL  R2,C37F2                 /* Ln#- 14 str */               0000113
+         LARL  R3,C37F3                 /* Ln#- 14 x */                 0000114
+* Check where the trailing space starts                                 0000115
+         CLI   1(R2),X'00'       Is 2nd byte a space? (1 digit)         0000116
+         JE    L14A        PACK1                                        0000117
+         CLI   2(R2),X'00'       Is 3nd byte a space? (2 digit)         0000118
+         JE    L14B        PACK2                                        0000119
+         CLI   3(R2),X'00'       Is 3nd byte a space? (3 digit)         0000120
+         JE    L14C        PACK3                                        0000121
+         CLI   4(R2),X'00'       Is 4nd byte a space? (4 digit)         0000122
+         JE    L14D        PACK4                                        0000123
+         CLI   5(R2),X'00'       Is 5nd byte a space? (5 digit)         0000124
+         JE    L14E        PACK5                                        0000125
+         CLI   6(R2),X'00'       Is 6nd byte a space? (6 digit)         0000126
+         JE    L14F        PACK6                                        0000127
+         CLI   7(R2),X'00'       Is 7nd byte a space? (7 digit)         0000128
+         JE    L14G        PACK7                                        0000129
+         PACK  0(6,R3),0(7,R2)                                          0000130
+         J     L14Z        FINISHED                                     0000131
+L14A     PACK  0(6,3),0(1,R2)                                           0000132
+         J     L14Z        FINISHED                                     0000133
+L14B     PACK  0(6,3),0(2,R2)                                           0000134
+         J     L14Z        FINISHED                                     0000135
+L14C     PACK  0(6,3),0(3,R2)                                           0000136
+         J     L14Z        FINISHED                                     0000137
+L14D     PACK  0(6,3),0(4,2)                                            0000138
+         J     L14Z        FINISHED                                     0000139
+L14E     PACK  0(6,3),0(5,2)                                            0000140
+         J     L14Z        FINISHED                                     0000141
+L14F     PACK  0(6,3),0(6,2)                                            0000142
+         J     L14Z        FINISHED                                     0000143
+L14G     PACK  0(6,3),0(7,2)                                            0000144
+L14Z     DS    0H                                                       0000145
+*                                                                       0000146
+         LARL  R9,L15                                                   0000147
+         LARL  R8,C370WTOB                                              0000148
+         MVC   0(5,R8),0(R9)            /* Ln#- 15  printf */           0000149
+         LHI   R10,5                                                    0000150
+         LARL  R4,OUTBIG0                                               0000151
+         LARL  R5,EDMASK                                                0000152
+         MVC   0(15,R4),0(R5)                                           0000153
+         LARL  R4,OUTBIG0                                               0000154
+         LARL  R5,C37F3                                                 0000155
+         ED    0(15,R4),0(R5)                                           0000156
+         LARL  R9,C370WTOB                                              0000157
+         LARL  R8,OUTBIG0                                               0000158
+         MVC   5(15,R9),0(R8)                                           0000159
+         AHI   R10,15                                                   0000160
+         TPUTL (R9),(R10),R,ASIS                                        0000161
+         XC    0(75,R11),0(R11)                                         0000162
+*                                                                       0000163
+         LARL  R9,C37F2                 /* Ln#- 17 abc */               0000164
+         LARL  R8,C370EOF                                               0000165
+         MVC   0(1,R9),0(R8)                                            0000166
+         MVC   1(0,R9),0(R9)                                            0000167
+         LARL  R9,C37F2                 /* Ln#- 17 abc */               0000168
+         LARL  R8,C37F7                                                 0000169
+         MVC   0(2,R9),0(R8)                                            0000170
+         LARL  R9,C37F2                 /* Ln#- 17 abc */               0000171
+         LARL  R8,C370EOF                                               0000172
+         MVC   3(1,R9),0(R8)                                            0000173
+* ==========================================================            0000174
+* 2. IDENTIFY INPUT LENGTH PACK INDIVIDUALLY (7 DIGITS)                 0000175
+* ==========================================================            0000176
+         LARL  R2,C37F2                 /* Ln#- 18 str */               0000177
+         LARL  R3,C37F3                 /* Ln#- 18 x */                 0000178
+* Check where the trailing space starts                                 0000179
+         CLI   1(R2),X'00'       Is 2nd byte a space? (1 digit)         0000180
+         JE    L18A        PACK1                                        0000181
+         CLI   2(R2),X'00'       Is 3nd byte a space? (2 digit)         0000182
+         JE    L18B        PACK2                                        0000183
+         CLI   3(R2),X'00'       Is 3nd byte a space? (3 digit)         0000184
+         JE    L18C        PACK3                                        0000185
+         CLI   4(R2),X'00'       Is 4nd byte a space? (4 digit)         0000186
+         JE    L18D        PACK4                                        0000187
+         CLI   5(R2),X'00'       Is 5nd byte a space? (5 digit)         0000188
+         JE    L18E        PACK5                                        0000189
+         CLI   6(R2),X'00'       Is 6nd byte a space? (6 digit)         0000190
+         JE    L18F        PACK6                                        0000191
+         CLI   7(R2),X'00'       Is 7nd byte a space? (7 digit)         0000192
+         JE    L18G        PACK7                                        0000193
+         PACK  0(6,R3),0(7,R2)                                          0000194
+         J     L18Z        FINISHED                                     0000195
+L18A     PACK  0(6,3),0(1,R2)                                           0000196
+         J     L18Z        FINISHED                                     0000197
+L18B     PACK  0(6,3),0(2,R2)                                           0000198
+         J     L18Z        FINISHED                                     0000199
+L18C     PACK  0(6,3),0(3,R2)                                           0000200
+         J     L18Z        FINISHED                                     0000201
+L18D     PACK  0(6,3),0(4,2)                                            0000202
+         J     L18Z        FINISHED                                     0000203
+L18E     PACK  0(6,3),0(5,2)                                            0000204
+         J     L18Z        FINISHED                                     0000205
+L18F     PACK  0(6,3),0(6,2)                                            0000206
+         J     L18Z        FINISHED                                     0000207
+L18G     PACK  0(6,3),0(7,2)                                            0000208
+L18Z     DS    0H                                                       0000209
+*                                                                       0000210
+         LARL  R9,L19                                                   0000211
+         LARL  R8,C370WTOB                                              0000212
+         MVC   0(5,R8),0(R9)            /* Ln#- 19  printf */           0000213
+         LHI   R10,5                                                    0000214
+         LARL  R4,OUTBIG0                                               0000215
+         LARL  R5,EDMASK                                                0000216
+         MVC   0(15,R4),0(R5)                                           0000217
+         LARL  R4,OUTBIG0                                               0000218
+         LARL  R5,C37F3                                                 0000219
+         ED    0(15,R4),0(R5)                                           0000220
+         LARL  R9,C370WTOB                                              0000221
+         LARL  R8,OUTBIG0                                               0000222
+         MVC   5(15,R9),0(R8)                                           0000223
+         AHI   R10,15                                                   0000224
+         TPUTL (R9),(R10),R,ASIS                                        0000225
+         XC    0(75,R11),0(R11)                                         0000226
+*                                                                       0000227
+         LARL  R9,C37F2                 /* Ln#- 21 abc */               0000228
+         LARL  R8,C370EOF                                               0000229
+         MVC   0(1,R9),0(R8)                                            0000230
+         MVC   1(1,R9),0(R9)                                            0000231
+         LARL  R9,C37F2                 /* Ln#- 21 abc */               0000232
+         LARL  R8,C37F8                                                 0000233
+         MVC   0(3,R9),0(R8)                                            0000234
+         LARL  R9,C37F2                 /* Ln#- 21 abc */               0000235
+         LARL  R8,C370EOF                                               0000236
+         MVC   4(1,R9),0(R8)                                            0000237
+* ==========================================================            0000238
+* 2. IDENTIFY INPUT LENGTH PACK INDIVIDUALLY (7 DIGITS)                 0000239
+* ==========================================================            0000240
+         LARL  R2,C37F2                 /* Ln#- 22 str */               0000241
+         LARL  R3,C37F3                 /* Ln#- 22 x */                 0000242
+* Check where the trailing space starts                                 0000243
+         CLI   1(R2),X'00'       Is 2nd byte a space? (1 digit)         0000244
+         JE    L22A        PACK1                                        0000245
+         CLI   2(R2),X'00'       Is 3nd byte a space? (2 digit)         0000246
+         JE    L22B        PACK2                                        0000247
+         CLI   3(R2),X'00'       Is 3nd byte a space? (3 digit)         0000248
+         JE    L22C        PACK3                                        0000249
+         CLI   4(R2),X'00'       Is 4nd byte a space? (4 digit)         0000250
+         JE    L22D        PACK4                                        0000251
+         CLI   5(R2),X'00'       Is 5nd byte a space? (5 digit)         0000252
+         JE    L22E        PACK5                                        0000253
+         CLI   6(R2),X'00'       Is 6nd byte a space? (6 digit)         0000254
+         JE    L22F        PACK6                                        0000255
+         CLI   7(R2),X'00'       Is 7nd byte a space? (7 digit)         0000256
+         JE    L22G        PACK7                                        0000257
+         PACK  0(6,R3),0(7,R2)                                          0000258
+         J     L22Z        FINISHED                                     0000259
+L22A     PACK  0(6,3),0(1,R2)                                           0000260
+         J     L22Z        FINISHED                                     0000261
+L22B     PACK  0(6,3),0(2,R2)                                           0000262
+         J     L22Z        FINISHED                                     0000263
+L22C     PACK  0(6,3),0(3,R2)                                           0000264
+         J     L22Z        FINISHED                                     0000265
+L22D     PACK  0(6,3),0(4,2)                                            0000266
+         J     L22Z        FINISHED                                     0000267
+L22E     PACK  0(6,3),0(5,2)                                            0000268
+         J     L22Z        FINISHED                                     0000269
+L22F     PACK  0(6,3),0(6,2)                                            0000270
+         J     L22Z        FINISHED                                     0000271
+L22G     PACK  0(6,3),0(7,2)                                            0000272
+L22Z     DS    0H                                                       0000273
+*                                                                       0000274
+         LARL  R9,L23                                                   0000275
+         LARL  R8,C370WTOB                                              0000276
+         MVC   0(5,R8),0(R9)            /* Ln#- 23  printf */           0000277
+         LHI   R10,5                                                    0000278
+         LARL  R4,OUTBIG0                                               0000279
+         LARL  R5,EDMASK                                                0000280
+         MVC   0(15,R4),0(R5)                                           0000281
+         LARL  R4,OUTBIG0                                               0000282
+         LARL  R5,C37F3                                                 0000283
+         ED    0(15,R4),0(R5)                                           0000284
+         LARL  R9,C370WTOB                                              0000285
+         LARL  R8,OUTBIG0                                               0000286
+         MVC   5(15,R9),0(R8)                                           0000287
+         AHI   R10,15                                                   0000288
+         TPUTL (R9),(R10),R,ASIS                                        0000289
+         XC    0(75,R11),0(R11)                                         0000290
+*                                                                       0000291
+         LARL  R9,C37F2                 /* Ln#- 25 abc */               0000292
+         LARL  R8,C370EOF                                               0000293
+         MVC   0(1,R9),0(R8)                                            0000294
+         MVC   1(2,R9),0(R9)                                            0000295
+         LARL  R9,C37F2                 /* Ln#- 25 abc */               0000296
+         LARL  R8,C37F9                                                 0000297
+         MVC   0(4,R9),0(R8)                                            0000298
+         LARL  R9,C37F2                 /* Ln#- 25 abc */               0000299
+         LARL  R8,C370EOF                                               0000300
+         MVC   5(1,R9),0(R8)                                            0000301
+* ==========================================================            0000302
+* 2. IDENTIFY INPUT LENGTH PACK INDIVIDUALLY (7 DIGITS)                 0000303
+* ==========================================================            0000304
+         LARL  R2,C37F2                 /* Ln#- 26 str */               0000305
+         LARL  R3,C37F3                 /* Ln#- 26 x */                 0000306
+* Check where the trailing space starts                                 0000307
+         CLI   1(R2),X'00'       Is 2nd byte a space? (1 digit)         0000308
+         JE    L26A        PACK1                                        0000309
+         CLI   2(R2),X'00'       Is 3nd byte a space? (2 digit)         0000310
+         JE    L26B        PACK2                                        0000311
+         CLI   3(R2),X'00'       Is 3nd byte a space? (3 digit)         0000312
+         JE    L26C        PACK3                                        0000313
+         CLI   4(R2),X'00'       Is 4nd byte a space? (4 digit)         0000314
+         JE    L26D        PACK4                                        0000315
+         CLI   5(R2),X'00'       Is 5nd byte a space? (5 digit)         0000316
+         JE    L26E        PACK5                                        0000317
+         CLI   6(R2),X'00'       Is 6nd byte a space? (6 digit)         0000318
+         JE    L26F        PACK6                                        0000319
+         CLI   7(R2),X'00'       Is 7nd byte a space? (7 digit)         0000320
+         JE    L26G        PACK7                                        0000321
+         PACK  0(6,R3),0(7,R2)                                          0000322
+         J     L26Z        FINISHED                                     0000323
+L26A     PACK  0(6,3),0(1,R2)                                           0000324
+         J     L26Z        FINISHED                                     0000325
+L26B     PACK  0(6,3),0(2,R2)                                           0000326
+         J     L26Z        FINISHED                                     0000327
+L26C     PACK  0(6,3),0(3,R2)                                           0000328
+         J     L26Z        FINISHED                                     0000329
+L26D     PACK  0(6,3),0(4,2)                                            0000330
+         J     L26Z        FINISHED                                     0000331
+L26E     PACK  0(6,3),0(5,2)                                            0000332
+         J     L26Z        FINISHED                                     0000333
+L26F     PACK  0(6,3),0(6,2)                                            0000334
+         J     L26Z        FINISHED                                     0000335
+L26G     PACK  0(6,3),0(7,2)                                            0000336
+L26Z     DS    0H                                                       0000337
+*                                                                       0000338
+         LARL  R9,L27                                                   0000339
+         LARL  R8,C370WTOB                                              0000340
+         MVC   0(5,R8),0(R9)            /* Ln#- 27  printf */           0000341
+         LHI   R10,5                                                    0000342
+         LARL  R4,OUTBIG0                                               0000343
+         LARL  R5,EDMASK                                                0000344
+         MVC   0(15,R4),0(R5)                                           0000345
+         LARL  R4,OUTBIG0                                               0000346
+         LARL  R5,C37F3                                                 0000347
+         ED    0(15,R4),0(R5)                                           0000348
+         LARL  R9,C370WTOB                                              0000349
+         LARL  R8,OUTBIG0                                               0000350
+         MVC   5(15,R9),0(R8)                                           0000351
+         AHI   R10,15                                                   0000352
+         TPUTL (R9),(R10),R,ASIS                                        0000353
+         XC    0(75,R11),0(R11)                                         0000354
+*                                                                       0000355
+         LARL  R9,C37F2                 /* Ln#- 29 abc */               0000356
+         LARL  R8,C370EOF                                               0000357
+         MVC   0(1,R9),0(R8)                                            0000358
+         MVC   1(3,R9),0(R9)                                            0000359
+         LARL  R9,C37F2                 /* Ln#- 29 abc */               0000360
+         LARL  R8,C37F10                                                0000361
+         MVC   0(5,R9),0(R8)                                            0000362
+         LARL  R9,C37F2                 /* Ln#- 29 abc */               0000363
+         LARL  R8,C370EOF                                               0000364
+         MVC   6(1,R9),0(R8)                                            0000365
+* ==========================================================            0000366
+* 2. IDENTIFY INPUT LENGTH PACK INDIVIDUALLY (7 DIGITS)                 0000367
+* ==========================================================            0000368
+         LARL  R2,C37F2                 /* Ln#- 30 str */               0000369
+         LARL  R3,C37F3                 /* Ln#- 30 x */                 0000370
+* Check where the trailing space starts                                 0000371
+         CLI   1(R2),X'00'       Is 2nd byte a space? (1 digit)         0000372
+         JE    L30A        PACK1                                        0000373
+         CLI   2(R2),X'00'       Is 3nd byte a space? (2 digit)         0000374
+         JE    L30B        PACK2                                        0000375
+         CLI   3(R2),X'00'       Is 3nd byte a space? (3 digit)         0000376
+         JE    L30C        PACK3                                        0000377
+         CLI   4(R2),X'00'       Is 4nd byte a space? (4 digit)         0000378
+         JE    L30D        PACK4                                        0000379
+         CLI   5(R2),X'00'       Is 5nd byte a space? (5 digit)         0000380
+         JE    L30E        PACK5                                        0000381
+         CLI   6(R2),X'00'       Is 6nd byte a space? (6 digit)         0000382
+         JE    L30F        PACK6                                        0000383
+         CLI   7(R2),X'00'       Is 7nd byte a space? (7 digit)         0000384
+         JE    L30G        PACK7                                        0000385
+         PACK  0(6,R3),0(7,R2)                                          0000386
+         J     L30Z        FINISHED                                     0000387
+L30A     PACK  0(6,3),0(1,R2)                                           0000388
+         J     L30Z        FINISHED                                     0000389
+L30B     PACK  0(6,3),0(2,R2)                                           0000390
+         J     L30Z        FINISHED                                     0000391
+L30C     PACK  0(6,3),0(3,R2)                                           0000392
+         J     L30Z        FINISHED                                     0000393
+L30D     PACK  0(6,3),0(4,2)                                            0000394
+         J     L30Z        FINISHED                                     0000395
+L30E     PACK  0(6,3),0(5,2)                                            0000396
+         J     L30Z        FINISHED                                     0000397
+L30F     PACK  0(6,3),0(6,2)                                            0000398
+         J     L30Z        FINISHED                                     0000399
+L30G     PACK  0(6,3),0(7,2)                                            0000400
+L30Z     DS    0H                                                       0000401
+*                                                                       0000402
+         LARL  R9,L31                                                   0000403
+         LARL  R8,C370WTOB                                              0000404
+         MVC   0(5,R8),0(R9)            /* Ln#- 31  printf */           0000405
+         LHI   R10,5                                                    0000406
+         LARL  R4,OUTBIG0                                               0000407
+         LARL  R5,EDMASK                                                0000408
+         MVC   0(15,R4),0(R5)                                           0000409
+         LARL  R4,OUTBIG0                                               0000410
+         LARL  R5,C37F3                                                 0000411
+         ED    0(15,R4),0(R5)                                           0000412
+         LARL  R9,C370WTOB                                              0000413
+         LARL  R8,OUTBIG0                                               0000414
+         MVC   5(15,R9),0(R8)                                           0000415
+         AHI   R10,15                                                   0000416
+         TPUTL (R9),(R10),R,ASIS                                        0000417
+         XC    0(75,R11),0(R11)                                         0000418
+*                                                                       0000419
+         MVC2  C370WTOB,L35                                             0000420
+         LARL  R11,C370WTOB                                             0000421
+         LHI   R10,24                                                   0000422
+         TPUTL (R11),(R10),R,ASIS                                       0000423
+         XC    0(75,R11),0(R11)                                         0000424
+C370EXIT DS    0H                                                       0000425
+         LARL  R11,INBUF                                                0000426
+         LHI   R10,L'INBUF                                              0000427
+         LR    R1,R11                                                   0000428
+         OILH  R1,X'8000'                                               0000429
+         LR    R0,R10                                                   0000430
+         SVC   93                                                       0000431
+         SUBEXIT                                                        0000432
+*                                                                       0000433
+*                                                                       0000434
+         EQUREGS                                                        0000435
+*                                                                       0000436
+         DS    0H                              /* /* c2a gen variable   0000437
+OUTBIG0  DS    CL15                            /* /* c2a gen variable   0000438
+         DS    0H                              /* /* c2a gen variable   0000439
+EDMASK   DC    X'40'                           /* /* c2a gen variable   0000440
+         DC    X'20',X'20'                     /* /* c2a gen variable   0000441
+         DC    X'6B'                           /* /* c2a gen variable   0000442
+         DC    X'20',X'20',X'20'               /* /* c2a gen variable   0000443
+         DC    X'6B'                           /* /* c2a gen variable   0000444
+         DC    X'20',X'20',X'20'               /* /* c2a gen variable   0000445
+         DC    X'6B'                           /* /* c2a gen variable   0000446
+         DC    X'20',X'21'                     /* /* c2a gen variable   0000447
+         DC    X'20'                           /* /* c2a gen variable   0000448
+         DC    X'C3D9'                         /* /* c2a gen variable   0000449
+         DS    0H                              /* /* c2a gen variable   0000450
+*                                                                       0000451
+         DS    0H                                                       0000452
+WK_STRG  DC    CL8' '                                                   0000453
+* Character Literals                                                    0000454
+*                                                                       0000455
+C37F6    DC    C'1'                                                     0000456
+         DS    0H                                                       0000457
+C37F7    DC    C'12'                                                    0000458
+         DS    0H                                                       0000459
+C37F8    DC    C'123'                                                   0000460
+         DS    0H                                                       0000461
+C37F9    DC    C'1234'                                                  0000462
+         DS    0H                                                       0000463
+C37F10   DC    C'12345'                                                 0000464
+         DS    0H                                                       0000465
+*                                                                       0000466
+C37F3    DC    PL6'0'                /* x  */                           0000467
+C37F4    DC    PL6'0'                /* z  */                           0000468
+argc     DC    PL6'0'                /* argc  */                        0000469
+NULL     DC    PL6'-1'               /* NULL  */                        0000470
+         DS    0H                                                       0000471
+*                                                                       0000472
+* Global Variables                                                      0000473
+*                                                                       0000474
+L11      DC    C'ctest13 test atoi program '                            0000475
+         DS    0H                                                       0000476
+L15      DC    C'x1 =  '                                                0000477
+         DS    0H                                                       0000478
+L19      DC    C'x2 =  '                                                0000479
+         DS    0H                                                       0000480
+L23      DC    C'x3 =  '                                                0000481
+         DS    0H                                                       0000482
+L27      DC    C'x4 =  '                                                0000483
+         DS    0H                                                       0000484
+L31      DC    C'x5 =  '                                                0000485
+         DS    0H                                                       0000486
+L35      DC    C'ctest13 end atoi program '                             0000487
+         DS    0H                                                       0000488
+         DS    0H                                                       0000489
+*                                                                       0000490
+*                                                                       0000491
+C37F2    DC    CL5' '                                                   0000492
+         DS    0H                                                       0000493
+argv     DC    CL32' '                                                  0000494
+*                                                                       0000495
+* Local Variables                                                       0000496
+*                                                                       0000497
+         DS    0H                                                       0000498
+*                                                                       0000499
+         LTORG                                                          0000500
+         DS    0H                              /* c2z gen variable  */  0000501
+C370ZERO DC    PL6'0'                          /* c2z gen variable  */  0000502
+         DS    0H                              /* c2z gen variable  */  0000503
+INBUF     DC    CL70' '                        /* c2z gen variable  */  0000504
+         DS    0H                              /* c2z gen variable  */  0000505
+C370EOF  DC    X'0'                            /* c2z gen variable  */  0000506
+*                                                                       0000507
+         DS    0H                              /* c2z gen variable  */  0000508
+C370WTO  DC    AL2(C370WTOE-*,0)               /* c2z gen variable  */  0000509
+C370WTOB DC    CL78' '                         /* c2z gen variable  */  0000510
+C370WTOE EQU   *                               /* c2z gen variable  */  0000511
+C370WTOL EQU   *-C370WTOB                      /* c2z gen variable  */  0000512
+*                                                                       0000513
+*                                                                       0000514
+         TN3270 SYMBOLS DEFINE TN3290 CONTROL AND ATTRIBUTE CODES       0000515
+         GUAM   SYMBOLS DEFINE GUI MCS, SCREEN, AND GRAPH CODES         0000516
+         END                                                            0000517
