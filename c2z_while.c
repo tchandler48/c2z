@@ -4756,12 +4756,9 @@ void c2_while_7() 					/* isdigit */
 
     strcpy(a_string, "         LHI   R2,1");
     src_line();
-    if (puncde == 1) 
-    {
-      strcpy(trace_1, "c2z_while c2_while_7 #302");
-      trace_rec_3();
-    }
-
+    strcpy(trace_1, "c2z_while c2_while_7 #302");
+    trace_rec_3();
+    
     snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
     strcpy(a_string, "L");
     strcat(a_string, wk_strg);
@@ -4844,7 +4841,6 @@ void c2_while_7() 					/* isdigit */
       strcat(wh_lb_1, "E");
       strcpy(start_lb_1,"L");
       strcat(start_lb_1, wk_strg);
-      strcat(start_lb_1, "E");
       wh_ct_1 = 1;
       goto wh_end7;
     }
@@ -4856,7 +4852,6 @@ void c2_while_7() 					/* isdigit */
       strcat(wh_lb_2, "E");
       strcpy(start_lb_2,"L");
       strcat(start_lb_2, wk_strg);
-      strcat(start_lb_2, "E");
       wh_ct_2 = 1;
       goto wh_end7;
     }
@@ -4868,7 +4863,6 @@ void c2_while_7() 					/* isdigit */
       strcat(wh_lb_3, "E");
       strcpy(start_lb_3,"L");
       strcat(start_lb_3, wk_strg);
-      strcat(start_lb_3, "E");
       wh_ct_3 = 1;
       goto wh_end7;
     }
@@ -4880,7 +4874,6 @@ void c2_while_7() 					/* isdigit */
       strcat(wh_lb_4, "E");
       strcpy(start_lb_4,"L");
       strcat(start_lb_4, wk_strg);
-      strcat(start_lb_4, "E");
       wh_ct_4 = 1;
       goto wh_end7;
     }
@@ -4892,7 +4885,6 @@ void c2_while_7() 					/* isdigit */
       strcat(wh_lb_5, "E");
       strcpy(start_lb_5,"L");
       strcat(start_lb_5, wk_strg);
-      strcat(start_lb_5, "E");
       wh_ct_5 = 1;
       goto wh_end7;
     }

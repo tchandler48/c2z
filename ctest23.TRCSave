@@ -1,0 +1,1137 @@
+2  2      c2z_define.c c2_define START                                #define BUFSIZE             80
+2  2      c2z_define.c c2_define x90 = 0                              #define BUFSIZE             80
+2  3      c2z_define.c c2_define START                                #define LINE_NUM            6
+2  3      c2z_define.c c2_define x90 = 0                              #define LINE_NUM            6
+2  4      c2z_define.c c2_define START                                #define TOKEN_LEN           21
+2  4      c2z_define.c c2_define x90 = 0                              #define TOKEN_LEN           21
+2  5      c2z_define.c c2_define START                                #define VAR_NAME            64
+2  5      c2z_define.c c2_define x90 = 0                              #define VAR_NAME            64
+2  6      c2z_define.c c2_define START                                #define LLEN                33
+2  6      c2z_define.c c2_define x90 = 0                              #define LLEN                33
+2  7      c2z_define.c c2_define START                                #define TOKEN_LEN           21
+2  7      c2z_define.c c2_define x90 = 0                              #define TOKEN_LEN           21
+2  8      c2z_define.c c2_define START                                #define MAX_VARS            30
+2  8      c2z_define.c c2_define x90 = 0                              #define MAX_VARS            30
+2  10     c2z scan char c2_char START                                    char r_string[BUFSIZE];
+2  10     c2z_char c2_char START                                         char r_string[BUFSIZE];
+2  10     c2z_char c2_char CHAR                                          char r_string[BUFSIZE];
+2  10     c2z_char c2_char_1 START                                       char r_string[BUFSIZE];
+2  11     c2z scan char c2_char START                                    char fielda[32];
+2  11     c2z_char c2_char START                                         char fielda[32];
+2  11     c2z_char c2_char CHAR                                          char fielda[32];
+2  11     c2z_char c2_char_1 START                                       char fielda[32];
+2  12     c2z scan char c2_char START                                    char fieldc[10];
+2  12     c2z_char c2_char START                                         char fieldc[10];
+2  12     c2z_char c2_char CHAR                                          char fieldc[10];
+2  12     c2z_char c2_char_1 START                                       char fieldc[10];
+2  13     c2z scan char c2_char START                                    char varname[32];
+2  13     c2z_char c2_char START                                         char varname[32];
+2  13     c2z_char c2_char CHAR                                          char varname[32];
+2  13     c2z_char c2_char_1 START                                       char varname[32];
+2  14     c2z scan char c2_int START                                     int  fieldb;
+2  14     c2z_int c2_int START                                           int  fieldb;
+2  14     c2z_int pass 2 int #1                                          int  fieldb;
+2  14     c2z_int.c c2_int_1 #2    fieldb                                int  fieldb;
+2  15     c2z scan char c2_int START                                     int  I;
+2  15     c2z_int c2_int START                                           int  I;
+2  15     c2z_int pass 2 int #1                                          int  I;
+2  15     c2z_int.c c2_int_1 #2    I                                     int  I;
+2  16     c2z scan char c2_int START                                     int  len;
+2  16     c2z_int c2_int START                                           int  len;
+2  16     c2z_int pass 2 int #1                                          int  len;
+2  16     c2z_int.c c2_int_1 #2    len                                   int  len;
+2  17     c2z scan char c2_int START                                     int  xyz;
+2  17     c2z_int c2_int START                                           int  xyz;
+2  17     c2z_int pass 2 int #1                                          int  xyz;
+2  17     c2z_int.c c2_int_1 #2    xyz                                   int  xyz;
+2  18     c2z scan char c2_int START                                     int  def;
+2  18     c2z_int c2_int START                                           int  def;
+2  18     c2z_int pass 2 int #1                                          int  def;
+2  18     c2z_int.c c2_int_1 #2    def                                   int  def;
+2  19     c2z scan char c2_int START                                     int  ghi;
+2  19     c2z_int c2_int START                                           int  ghi;
+2  19     c2z_int pass 2 int #1                                          int  ghi;
+2  19     c2z_int.c c2_int_1 #2    ghi                                   int  ghi;
+2  20     c2z scan char c2_int START                                     int  jkl;
+2  20     c2z_int c2_int START                                           int  jkl;
+2  20     c2z_int pass 2 int #1                                          int  jkl;
+2  20     c2z_int.c c2_int_1 #2    jkl                                   int  jkl;
+2  21     c2z scan char c2_int START                                     int  mno;
+2  21     c2z_int c2_int START                                           int  mno;
+2  21     c2z_int pass 2 int #1                                          int  mno;
+2  21     c2z_int.c c2_int_1 #2    mno                                   int  mno;
+2  22     c2z scan char c2_int START                                     int  pqr;
+2  22     c2z_int c2_int START                                           int  pqr;
+2  22     c2z_int pass 2 int #1                                          int  pqr;
+2  22     c2z_int.c c2_int_1 #2    pqr                                   int  pqr;
+2  23     c2z scan char c2_int START                                     int  ii;
+2  23     c2z_int c2_int START                                           int  ii;
+2  23     c2z_int pass 2 int #1                                          int  ii;
+2  23     c2z_int.c c2_int_1 #2    ii                                    int  ii;
+2  24     c2z scan char c2_int START                                     int  ret = 0;
+2  24     c2z_int c2_int START                                           int  ret = 0;
+2  24     c2z_int pass 2 int #1                                          int  ret = 0;
+2  24     c2z_int.c c2_int_2 START                                       int  ret = 0;
+2  26     c2z scan char c2_char START                                    char sn_stack[MAX_VARS][VAR_NAME];
+2  26     c2z_char c2_char START                                         char sn_stack[MAX_VARS][VAR_NAME];
+2  26     c2z_char c2_char CHAR                                          char sn_stack[MAX_VARS][VAR_NAME];
+2  26     c2z_char c2_char_9 START                                       char sn_stack[MAX_VARS][VAR_NAME];
+2  27     c2z scan char c2_int START                                      int sv_stack[MAX_VARS];
+2  27     c2z_int c2_int START                                            int sv_stack[MAX_VARS];
+2  27     c2z_int pass 2 int #1                                           int sv_stack[MAX_VARS];
+2  27     c2z_int.c c2_int_5                                              int sv_stack[MAX_VARS];
+2  29     c2z scan char c2_char START                                    char in_stack[MAX_VARS][VAR_NAME];
+2  29     c2z_char c2_char START                                         char in_stack[MAX_VARS][VAR_NAME];
+2  29     c2z_char c2_char CHAR                                          char in_stack[MAX_VARS][VAR_NAME];
+2  29     c2z_char c2_char_9 START                                       char in_stack[MAX_VARS][VAR_NAME];
+2  30     c2z scan char c2_int START                                      int iv_stack[MAX_VARS];
+2  30     c2z_int c2_int START                                            int iv_stack[MAX_VARS];
+2  30     c2z_int pass 2 int #1                                           int iv_stack[MAX_VARS];
+2  30     c2z_int.c c2_int_5                                              int iv_stack[MAX_VARS];
+2  32     c2z scan char c2_char START                                    char array1[MAX_VARS][VAR_NAME];
+2  32     c2z_char c2_char START                                         char array1[MAX_VARS][VAR_NAME];
+2  32     c2z_char c2_char CHAR                                          char array1[MAX_VARS][VAR_NAME];
+2  32     c2z_char c2_char_9 START                                       char array1[MAX_VARS][VAR_NAME];
+2  35     c2z pass 2 MAIN                                             int main(int argc, char *argv[])
+2  35     c2z_main.c c2_main                                          int main(int argc, char *argv[])
+2  36     c2z.c Pass 2 { }                                            {
+2  36     c2z_parameter c2_param_ct START                             {
+2  38     c2z scan printf                                               printf("Hello Z390 World\n");
+2  40     c2z pass_2 scan strcpy                                        strcpy(fielda, "abcdefghijhkl");
+2  40     c2z_strcpy.c c2_strcpy_pass2 START                            strcpy(fielda, "abcdefghijhkl");
+2  40     c2z_strcpy c2_strcpy_pass2 subroutine #1                      strcpy(fielda, "abcdefghijhkl");
+2  40     c2z_strcpy c2_pass2_strcpy_2 START                            strcpy(fielda, "abcdefghijhkl");
+2  41     c2z scan printf                                               printf("fielda = %s ",fielda);
+2  43     c2z pass 2 scan strlen                                        len = strlen(fielda);
+2  43     c2z_strlen c2_strlen_pass2                                    len = strlen(fielda);
+2  44     c2z scan printf                                               printf("len fielda = %d\n",len);
+2  46     c2z_pass_2.c c2_math_literal STAFT                            I = 0;
+2  46     c2z_pass_2.c c2_math_literal_1                                I = 0;
+2  46     c2z_pass_2.c c2_pass2_math START                              I = 0;
+2  46     c2z_pass_2 c2_pass2_math subroutine #1                        I = 0;
+2  46     c2z_pass_2 c2_pass2_math subroutine #2                        I = 0;
+2  46     c2z_pass_2.c c2_pass2_math1 Branch                            I = 0;
+2  46     c2z_pass_2.c c2_pass2_math_1 START                            I = 0;
+2  46     c2z_pass_2.c c2_pass2_math_1 START                            I = 0;
+2  47     c2z pass_2 scan strcpy                                        strcpy(sn_stack[I], fielda);
+2  47     c2z_strcpy.c c2_strcpy_pass2 START                            strcpy(sn_stack[I], fielda);
+2  47     c2z_strcpy.c c2_strcpy_pass2 subroutine #3                    strcpy(sn_stack[I], fielda);
+2  48     c2z scan printf                                               printf("sn_stack I = %s\n",sn_stack[I]);
+2  50     c2z pass 2 scan strlen                                        len = strlen(sn_stack[I]);
+2  50     c2z_strlen c2_strlen_pass2                                    len = strlen(sn_stack[I]);
+2  51     c2z scan printf                                               printf("len sn_stack[I] = %d\n",len);
+2  53     c2z_pass_2.c c2_math_literal STAFT                            ii = 0;
+2  53     c2z_pass_2.c c2_math_literal_1                                ii = 0;
+2  53     c2z_pass_2.c c2_pass2_math START                              ii = 0;
+2  53     c2z_pass_2 c2_pass2_math subroutine #1                        ii = 0;
+2  53     c2z_pass_2 c2_pass2_math subroutine #2                        ii = 0;
+2  53     c2z_pass_2.c c2_pass2_math1 Branch                            ii = 0;
+2  53     c2z_pass_2.c c2_pass2_math_1 START                            ii = 0;
+2  53     c2z_pass_2.c c2_pass2_math_1 START                            ii = 0;
+2  54     c2z pass_2 scan strcpy                                        strcpy(array1[ii], fielda);
+2  54     c2z_strcpy.c c2_strcpy_pass2 START                            strcpy(array1[ii], fielda);
+2  54     c2z_strcpy.c c2_strcpy_pass2 subroutine #3                    strcpy(array1[ii], fielda);
+2  55     c2z scan printf                                               printf("array1 = %s\n",array1[ii]);
+2  57     c2z pass 2 scan ++                                            I++;
+2  58     c2z pass_2 scan strcpy                                        strcpy(sn_stack[I],fielda);
+2  58     c2z_strcpy.c c2_strcpy_pass2 START                            strcpy(sn_stack[I],fielda);
+2  58     c2z_strcpy.c c2_strcpy_pass2 subroutine #3                    strcpy(sn_stack[I],fielda);
+2  59     c2z scan printf                                               printf("sn_stack 1 = %s\n",sn_stack[1]);
+2  61     c2z_pass_2.c c2_math_literal STAFT                            ii = 1;
+2  61     c2z_pass_2.c c2_math_literal_1                                ii = 1;
+2  61     c2z_pass_2.c c2_pass2_math START                              ii = 1;
+2  61     c2z_pass_2 c2_pass2_math subroutine #1                        ii = 1;
+2  61     c2z_pass_2 c2_pass2_math subroutine #2                        ii = 1;
+2  61     c2z_pass_2.c c2_pass2_math1 Branch                            ii = 1;
+2  61     c2z_pass_2.c c2_pass2_math_1 START                            ii = 1;
+2  61     c2z_pass_2.c c2_pass2_math_1 START                            ii = 1;
+2  62     c2z pass_2 scan strcpy                                        strcpy(array1[ii], "98765");
+2  62     c2z_strcpy.c c2_strcpy_pass2 START                            strcpy(array1[ii], "98765");
+2  62     c2z_strcpy c2_strcpy_pass2 subroutine #1                      strcpy(array1[ii], "98765");
+2  62     c2z_strcpy c2_pass2_strcpy_2 START                            strcpy(array1[ii], "98765");
+2  62     c2z_strcpy c2_pass2_strcpy_2 subroutine 200                   strcpy(array1[ii], "98765");
+2  63     c2z scan printf                                               printf("array1 = %s\n",array1[ii]);
+2  65     c2z_pass_2.c c2_math_literal STAFT                            ii = 0;
+2  65     c2z_pass_2.c c2_math_literal_1                                ii = 0;
+2  65     c2z_pass_2.c c2_pass2_math START                              ii = 0;
+2  65     c2z_pass_2 c2_pass2_math subroutine #1                        ii = 0;
+2  65     c2z_pass_2 c2_pass2_math subroutine #2                        ii = 0;
+2  65     c2z_pass_2.c c2_pass2_math1 Branch                            ii = 0;
+2  65     c2z_pass_2.c c2_pass2_math_1 START                            ii = 0;
+2  65     c2z_pass_2.c c2_pass2_math_1 START                            ii = 0;
+2  66     c2z_pass_2.c c2_math_literal STAFT                            ret = strcmp(array1[ii], fielda);
+2  66     c2z_pass_2.c c2_pass2_math START                              ret = strcmp(array1[ii], fielda);
+2  66     c2z_pass_2 c2_pass2_math subroutine #1                        ret = strcmp(array1[ii], fielda);
+2  66     c2z_pass_2 c2_pass2_math subroutine #2                        ret = strcmp(array1[ii], fielda);
+2  66     c2z_pass_2.c c2_pass2_math_6 BRANCH                           ret = strcmp(array1[ii], fielda);
+2  66     c2z_pass_2.c c2_pass2_math_6 START                            ret = strcmp(array1[ii], fielda);
+2  67     c2z scan printf                                               printf("ret = %d\n",ret);
+2  70     c2z scan printf                                               printf("End of ctest23\n");
+2  72     c2z.c Pass 2 { }                                            }
+2  72     c2z_parameter c2_param_ct START                             }
+2  73     c2z.c Pass 2 { }                                            }
+2  73     c2z_parameter c2_param_ct START                             }
+2  0      c2z_pass_3 c2_pass_3 START                                  }
+2  0      c2z_pass_3 generated #1         *                                                                       0000001
+2  0      c2z_pass_3 generated #2         *  This program was generated by c2z parser.                            0000002
+2  0      c2z_pass_3 generated #3         *  Generated code is for the z390 MLC.                                  0000003
+2  0      c2z_pass_3 generated #4         *  Copyright (c) TCCS 2015 - 2026                                       0000004
+2  0      c2z_pass_3 generated #5         *                                                                       0000005
+2  0      c2z_pass_3 generated #9                   MACRO                                                         0000006
+2  0      c2z_pass_3 generated #10        &N        SUBENTRY                                                      0000007
+2  0      c2z_pass_3 generated #11        &N        CSECT                                                         0000008
+2  0      c2z_pass_3 generated #12                  STM    14,12,12(13)                                           0000009
+2  0      c2z_pass_3 generated #13                  JAS    15,CONTINUE                                            0000010
+2  0      c2z_pass_3 generated #14                  DC     18F'0'                                                 0000011
+2  0      c2z_pass_3 generated #15                  DC     CL8'&N'                                                0000012
+2  0      c2z_pass_3 generated #16                  DC     CL8'&SYSDATE'                                          0000013
+2  0      c2z_pass_3 generated #17                  DC     CL8'&SYSTIME'                                          0000014
+2  0      c2z_pass_3 generated #19        CONTINUE  DS     0H                                                     0000015
+2  0      c2z_pass_3 generated #20                  ST     15,8(13)                                               0000016
+2  0      c2z_pass_3 generated #21                  ST     13,4(15)                                               0000017
+2  0      c2z_pass_3 generated #22                  LR     13,15                                                  0000018
+2  0      c2z pass 3 generated #23                  USING  &N+8,13                                                0000019
+2  0      c2z pass 3 generated #24                  MEND                                                          0000020
+2  0      c2z pass 3 generated #25        *                                                                       0000021
+2  0      c2z pass 3 generated #26                  MACRO                                                         0000022
+2  0      c2z pass 3 generated #27                  SUBEXIT                                                       0000023
+2  0      c2z pass 3 generated #28                  LAEY   15,0                                                   0000024
+2  0      c2z pass 3 generated #29                  L      13,4(,13)                                              0000025
+2  0      c2z pass 3 generated #30                  L      14,12(,13)                                             0000026
+2  0      c2z pass 3 generated #31                  LM     2,12,28(13)                                            0000027
+2  0      c2z pass 3 generated #32                  BR     14                                                     0000028
+2  0      c2z pass 3 generated #33                  MEND                                                          0000029
+2  0      c2z pass 3 generated #34        *                                                                       0000030
+2  0      c2z pass 3 generated #35        *  This is a modified MVC2 macro.  Modified for baseless code           0000031
+2  0      c2z pass 3 generated #36        *  Modified by TCCS 2016 - 2026                                         0000032
+2  0      c2z pass 3 generated #37        *  Performs a MVC operation, using Source Length NOT Target Length      0000033
+2  0      c2z pass 3 generated #38        *                                                                       0000034
+2  0      c2z pass 3 generated #39                  MACRO                                                         0000035
+2  0      c2z pass 3 generated #40        &LAB      MVC2   &TARGET,&SOURCE                                        0000036
+2  0      c2z pass 3 generated #41        &LAB      LARL   R8,&SOURCE                                             0000037
+2  0      c2z pass 3 generated #42                  LARL   R9,&TARGET                                             0000038
+2  0      c2z pass 3 generated #43                  MVC    0(L'&SOURCE,R9),0(R8)                                  0000039
+2  0      c2z pass 3 generated #44                  MEND                                                          0000040
+2  0      c2z pass 3 generated #45        *                                                                       0000041
+2  0      c2z pass 3 generated #46        *  This is a modified MVC2 macro.  baseless code                        0000042
+2  0      c2z pass 3 generated #47        *  Modified by TCCS 2016 - 2020                                         0000043
+2  0      c2z pass 3 generated #48        *  Performs a MVC operation, using Source Length NOT Target Length      0000044
+2  0      c2z pass 3 generated #49        *                                                                       0000045
+2  0      c2z pass 3 generated #50                  MACRO                                                         0000046
+2  0      c2z pass 3 generated #51        &LAB      MVC3   &SOURCE                                                0000047
+2  0      c2z pass 3 generated #52        &LAB      LARL   R8,&SOURCE                                             0000048
+2  0      c2z pass 3 generated #53                  MVC    0(L'&SOURCE,R6),0(R8)                                  0000049
+2  0      c2z pass 3 generated #54                  MEND                                                          0000050
+2  0      c2z pass 3 generated #55        *                                                                       0000051
+2  0      c2z pass 3 Generated #56        ctest23  SUBENTRY                                                       0000052
+2  0      c2z pass 3 Generated #57                 GUAML WINDOW,TITLE,'c2z V1.0'                                  0000053
+2  0      c2z pass 3 Generated #58                 JLU   START                    /* Ln#- 0 R5 parm lg */         0000054
+2  0      c2z pass 3 Generated #59                 DS    0H                              /* c2z gen variable  */  0000055
+2  0      c2z pass 3 Generated #60        GETFLGS  EQU   B'10000000'                     /* c2z gen variable  */  0000056
+2  0      c2z pass 3 Generated #61        WTOINP   DS    0H                                                       0000057
+2  0      c2z pass 3 Generated #62                 LARL  4,GETFLGS                                                0000058
+2  0      c2z pass 3 Generated #63                 SLL   4,24                                                     0000059
+2  0      c2z pass 3 Generated #64                 OR    11,4                                                     0000060
+2  0      c2z pass 3 Generated #65                 TGETL  (R11),(R10),R                                           0000061
+2  0      c2z pass 3 Generated #66                 PR                                                             0000062
+2  0      c2z pass 3 Generated #67        *********************************************************               0000063
+2  0      c2z pass 3 Generated #68        *  open/close macro code goes here                      *               0000064
+2  0      c2z pass 3 Generated #69        *********************************************************               0000065
+2  0      c2z pass 3 Generated #70        C370END  DS    0H                                                       0000068
+2  0      c2z pass 3 Generated #71                 SUBEXIT                                                        0000069
+2  0      c2z pass 3 Generated #72        ******************************************************************      0000070
+2  0      c2z pass 3 Generated #73        *                                                                *      0000071
+2  0      c2z pass 3 Generated #74        * STATIC STORAGE AREA FOR CSECT - NO BASE REG REQUIRED.          *      0000072
+2  0      c2z pass 3 Generated #75        *                               - LARL ADDRESSING IS USED        *      0000073
+2  0      c2z pass 3 Generated #76        *                                                                *      0000074
+2  0      c2z pass 3 Generated #77        ******************************************************************      0000075
+2  0      c2z pass 3 Generated #43        ******************************************************************      0000076
+2  0      c2z pass 3 Generated #44        *                                                                *      0000077
+2  0      c2z pass 3 Generated #45        * CODE AREA FOR CSECT -DOESN'T REQUIRE BASE REGISTER COVERAGE    *      0000078
+2  0      c2z pass 3 Generated #46        *                     -USE RELATIVE BRANCHES HERE                *      0000079
+2  0      c2z pass 3 Generated #47        *                     -DON'T CODE LITERALS HERE                  *      0000080
+2  0      c2z pass 3 Generated #48        *                                                                *      0000081
+2  0      c2z pass 3 Generated #49        ******************************************************************      0000082
+2  0      c2z pass 3 Generated #50        START    DS    0H                                                       0000083
+2  2      c2z.c pass 3 #define                                        #define BUFSIZE             80
+2  3      c2z.c pass 3 #define                                        #define LINE_NUM            6
+2  4      c2z.c pass 3 #define                                        #define TOKEN_LEN           21
+2  5      c2z.c pass 3 #define                                        #define VAR_NAME            64
+2  6      c2z.c pass 3 #define                                        #define LLEN                33
+2  7      c2z.c pass 3 #define                                        #define TOKEN_LEN           21
+2  8      c2z.c pass 3 #define                                        #define MAX_VARS            30
+2  10     c2z_char c2_char_punch START                                   char r_string[BUFSIZE];
+2  10     c2z_char c2_char_punch #1                LARL  R8,C37F7                 /* Ln#- 10 r_string */          0000084
+2  10     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000085
+2  10     c2z_char c2_char_punch #3                MVC   1(L'C37F7-1,R8),0(R8)                                    0000086
+2  11     c2z_char c2_char_punch START                                   char fielda[32];
+2  11     c2z_char c2_char_punch #1                LARL  R8,C37F9                 /* Ln#- 11 fielda */            0000087
+2  11     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000088
+2  11     c2z_char c2_char_punch #3                MVC   1(L'C37F9-1,R8),0(R8)                                    0000089
+2  12     c2z_char c2_char_punch START                                   char fieldc[10];
+2  12     c2z_char c2_char_punch #1                LARL  R8,C37F11                /* Ln#- 12 fieldc */            0000090
+2  12     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000091
+2  12     c2z_char c2_char_punch #3                MVC   1(L'C37F11-1,R8),0(R8)                                   0000092
+2  13     c2z_char c2_char_punch START                                   char varname[32];
+2  13     c2z_char c2_char_punch #1                LARL  R8,C37F13                /* Ln#- 13 varname */           0000093
+2  13     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000094
+2  13     c2z_char c2_char_punch #3                MVC   1(L'C37F13-1,R8),0(R8)                                   0000095
+2  14     c2z_int c2_int_punch START                                     int  fieldb;
+2  14     c2z_int c2_int_punch_1 START                                   int  fieldb;
+2  14     c2z_int c2_int_punch_1 #1                LARL  R8,C37F14                /* Ln#- 14 fieldb */            0000096
+2  14     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 14 C370ZERO */          0000097
+2  14     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000098
+2  15     c2z_int c2_int_punch START                                     int  I;
+2  15     c2z_int c2_int_punch_1 START                                   int  I;
+2  15     c2z_int c2_int_punch_1 #1                LARL  R8,C37F15                /* Ln#- 15 I */                 0000099
+2  15     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 15 C370ZERO */          0000100
+2  15     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000101
+2  16     c2z_int c2_int_punch START                                     int  len;
+2  16     c2z_int c2_int_punch_1 START                                   int  len;
+2  16     c2z_int c2_int_punch_1 #1                LARL  R8,C37F16                /* Ln#- 16 len */               0000102
+2  16     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 16 C370ZERO */          0000103
+2  16     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000104
+2  17     c2z_int c2_int_punch START                                     int  xyz;
+2  17     c2z_int c2_int_punch_1 START                                   int  xyz;
+2  17     c2z_int c2_int_punch_1 #1                LARL  R8,C37F17                /* Ln#- 17 xyz */               0000105
+2  17     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 17 C370ZERO */          0000106
+2  17     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000107
+2  18     c2z_int c2_int_punch START                                     int  def;
+2  18     c2z_int c2_int_punch_1 START                                   int  def;
+2  18     c2z_int c2_int_punch_1 #1                LARL  R8,C37F18                /* Ln#- 18 def */               0000108
+2  18     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 18 C370ZERO */          0000109
+2  18     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000110
+2  19     c2z_int c2_int_punch START                                     int  ghi;
+2  19     c2z_int c2_int_punch_1 START                                   int  ghi;
+2  19     c2z_int c2_int_punch_1 #1                LARL  R8,C37F19                /* Ln#- 19 ghi */               0000111
+2  19     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 19 C370ZERO */          0000112
+2  19     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000113
+2  20     c2z_int c2_int_punch START                                     int  jkl;
+2  20     c2z_int c2_int_punch_1 START                                   int  jkl;
+2  20     c2z_int c2_int_punch_1 #1                LARL  R8,C37F20                /* Ln#- 20 jkl */               0000114
+2  20     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 20 C370ZERO */          0000115
+2  20     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000116
+2  21     c2z_int c2_int_punch START                                     int  mno;
+2  21     c2z_int c2_int_punch_1 START                                   int  mno;
+2  21     c2z_int c2_int_punch_1 #1                LARL  R8,C37F21                /* Ln#- 21 mno */               0000117
+2  21     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 21 C370ZERO */          0000118
+2  21     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000119
+2  22     c2z_int c2_int_punch START                                     int  pqr;
+2  22     c2z_int c2_int_punch_1 START                                   int  pqr;
+2  22     c2z_int c2_int_punch_1 #1                LARL  R8,C37F22                /* Ln#- 22 pqr */               0000120
+2  22     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 22 C370ZERO */          0000121
+2  22     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000122
+2  23     c2z_int c2_int_punch START                                     int  ii;
+2  23     c2z_int c2_int_punch_1 START                                   int  ii;
+2  23     c2z_int c2_int_punch_1 #1                LARL  R8,C37F23                /* Ln#- 23 ii */                0000123
+2  23     c2z_int c2_int_punch_1 #2                LARL  R7,C370ZERO              /* Ln#- 23 C370ZERO */          0000124
+2  23     c2z_int c2_int_punch_1 #3                ZAP   0(6,R8),0(6,R7)                                          0000125
+2  24     c2z_int c2_int_punch START                                     int  ret = 0;
+2  24     c2z_int c2_int_punch_1 START                                   int  ret = 0;
+2  24     c2z_int c2_int_punch_1 #4                LARL  R6,C37F25                /* Ln#- 24 ret */               0000126
+2  24     c2z_int c2_int_punch_1 #9                LHI   R5,0                                                     0000127
+2  24     c2z_int c2_int_punch_1 #10               LARL  R7,C370U                                                 0000128
+2  24     c2z_int c2_int_punch_1 #11               CVD   R5,0(R7)                                                 0000129
+2  24     c2z_int c2_int_punch_1 #12               LARL  R8,C370NWK2                                              0000130
+2  24     c2z_int c2_int_punch_1 #13               LARL  R7,C370U                                                 0000131
+2  24     c2z_int c2_int_punch_1 #14               ZAP   0(6,R8),0(8,R7)                                          0000132
+2  24     c2z_int c2_int_punch_1 #15               ZAP   0(6,R6),0(6,R8)                                          0000133
+2  26     c2z_char c2_char_punch START                                   char sn_stack[MAX_VARS][VAR_NAME];
+2  26     c2z_char c2_char_punch #1                LARL  R8,C37F26                /* Ln#- 26 sn_stack */          0000134
+2  26     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000135
+2  26     c2z_char c2_char_punch #3                MVC   1(L'C37F26-1,R8),0(R8)                                   0000136
+2  27     c2z_int c2_int_punch START                                      int sv_stack[MAX_VARS];
+2  27     c2z_int c2_int_punch_2                                          int sv_stack[MAX_VARS];
+2  29     c2z_char c2_char_punch START                                   char in_stack[MAX_VARS][VAR_NAME];
+2  29     c2z_char c2_char_punch #1                LARL  R8,C37F32                /* Ln#- 29 in_stack */          0000137
+2  29     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000138
+2  29     c2z_char c2_char_punch #3                MVC   1(L'C37F32-1,R8),0(R8)                                   0000139
+2  30     c2z_int c2_int_punch START                                      int iv_stack[MAX_VARS];
+2  30     c2z_int c2_int_punch_2                                          int iv_stack[MAX_VARS];
+2  32     c2z_char c2_char_punch START                                   char array1[MAX_VARS][VAR_NAME];
+2  32     c2z_char c2_char_punch #1                LARL  R8,C37F38                /* Ln#- 32 array1 */            0000140
+2  32     c2z_char c2_char_punch #2                MVI   0(R8),C' '                                               0000141
+2  32     c2z_char c2_char_punch #3                MVC   1(L'C37F38-1,R8),0(R8)                                   0000142
+2  35     c2z pass 3 punch MAIN                                       int main(int argc, char *argv[])
+2  35     c2z_free c2_free array-char                                     free(sn_stack)
+2  35     c2z_free c2_free array_char #1  FR1      DS    0H                                                       0000143
+2  35     c2z_free c2_free array_char #2           LHI   R5,30                                                    0000144
+2  35     c2z_free c2_free array_char #3           LARL  R6,A371T                 /* Ln#- 35 sn_stack */          0000145
+2  35     c2z_free c2_free array_char #5  FR1L     DS    0H                                                       0000146
+2  35     c2z_free c2_free array_char #6           LARL  R8,C370B1                                                0000147
+2  35     c2z_free c2_free array_char #7           MVC   0(1,R6),0(R8)                                            0000148
+2  35     c2z_free c2_free array_char #8           MVC   1(63,R6),0(R6)                                           0000149
+2  35     c2z_free c2_free array_char #9           LARL  R8,C370EOF                                               0000150
+2  35     c2z_free c2_free array_char #10          MVC   0(1,R6),0(R8)                                            0000151
+2  35     c2z_free c2_free array_char #11          LAEY  R6,A371L(R0,R6)                                          0000152
+2  35     c2z_free c2_free array_char #12          JCT   R5,FR1L                                                  0000153
+2  35     c2z_free c2_free array_char #13 *                                                                       0000154
+2  35     c2z_free c2_free array_numeric                                  free(sv_stack)
+2  35     c2z_free c2_free array_num #1   FR2      DS    0H                       /* Ln#- 35 free */              0000155
+2  35     c2z_free c2_free array_num #2            LHI   R5,30                                                    0000156
+2  35     c2z_free c2_free array_num #3            LARL  R6,A372T                 /* Ln#- 35 sv_stack */          0000157
+2  35     c2z_free c2_free array_num #4   FR2L     DS    0H                                                       0000158
+2  35     c2z_free c2_free array_num #5            LARL  R8,C370ZERO                                              0000159
+2  35     c2z_free c2_free array_num #6            ZAP   0(6,R6),0(6,R8)                                          0000160
+2  35     c2z_free c2_free array_num #7            LAEY  R6,A372L(R0,R6)                                          0000161
+2  35     c2z_free c2_free array_num #8            JCT   R5,FR2L                                                  0000162
+2  35     c2z_free c2_free array_num #9   *                                                                       0000163
+2  35     c2z_free c2_free array-char                                     free(in_stack)
+2  35     c2z_free c2_free array_char #1  FR3      DS    0H                                                       0000164
+2  35     c2z_free c2_free array_char #2           LHI   R5,30                                                    0000165
+2  35     c2z_free c2_free array_char #3           LARL  R6,A373T                 /* Ln#- 35 in_stack */          0000166
+2  35     c2z_free c2_free array_char #5  FR3L     DS    0H                                                       0000167
+2  35     c2z_free c2_free array_char #6           LARL  R8,C370B1                                                0000168
+2  35     c2z_free c2_free array_char #7           MVC   0(1,R6),0(R8)                                            0000169
+2  35     c2z_free c2_free array_char #8           MVC   1(63,R6),0(R6)                                           0000170
+2  35     c2z_free c2_free array_char #9           LARL  R8,C370EOF                                               0000171
+2  35     c2z_free c2_free array_char #10          MVC   0(1,R6),0(R8)                                            0000172
+2  35     c2z_free c2_free array_char #11          LAEY  R6,A373L(R0,R6)                                          0000173
+2  35     c2z_free c2_free array_char #12          JCT   R5,FR3L                                                  0000174
+2  35     c2z_free c2_free array_char #13 *                                                                       0000175
+2  35     c2z_free c2_free array_numeric                                  free(iv_stack)
+2  35     c2z_free c2_free array_num #1   FR4      DS    0H                       /* Ln#- 35 free */              0000176
+2  35     c2z_free c2_free array_num #2            LHI   R5,30                                                    0000177
+2  35     c2z_free c2_free array_num #3            LARL  R6,A374T                 /* Ln#- 35 iv_stack */          0000178
+2  35     c2z_free c2_free array_num #4   FR4L     DS    0H                                                       0000179
+2  35     c2z_free c2_free array_num #5            LARL  R8,C370ZERO                                              0000180
+2  35     c2z_free c2_free array_num #6            ZAP   0(6,R6),0(6,R8)                                          0000181
+2  35     c2z_free c2_free array_num #7            LAEY  R6,A374L(R0,R6)                                          0000182
+2  35     c2z_free c2_free array_num #8            JCT   R5,FR4L                                                  0000183
+2  35     c2z_free c2_free array_num #9   *                                                                       0000184
+2  35     c2z_free c2_free array-char                                     free(array1)
+2  35     c2z_free c2_free array_char #1  FR5      DS    0H                                                       0000185
+2  35     c2z_free c2_free array_char #2           LHI   R5,30                                                    0000186
+2  35     c2z_free c2_free array_char #3           LARL  R6,A375T                 /* Ln#- 35 array1 */            0000187
+2  35     c2z_free c2_free array_char #5  FR5L     DS    0H                                                       0000188
+2  35     c2z_free c2_free array_char #6           LARL  R8,C370B1                                                0000189
+2  35     c2z_free c2_free array_char #7           MVC   0(1,R6),0(R8)                                            0000190
+2  35     c2z_free c2_free array_char #8           MVC   1(63,R6),0(R6)                                           0000191
+2  35     c2z_free c2_free array_char #9           LARL  R8,C370EOF                                               0000192
+2  35     c2z_free c2_free array_char #10          MVC   0(1,R6),0(R8)                                            0000193
+2  35     c2z_free c2_free array_char #11          LAEY  R6,A375L(R0,R6)                                          0000194
+2  35     c2z_free c2_free array_char #12          JCT   R5,FR5L                                                  0000195
+2  35     c2z_free c2_free array_char #13 *                                                                       0000196
+2  38     c2z_print c2_printf_literal                                   printf("Hello Z390 World\n");
+2  38     c2z_print c2_printf_literal #5  *                                                                       0000197
+2  38     c2z_print c2_printf_literal #6           MVC2  C370WTOB,L38                                             0000198
+2  38     c2z_print c2_printf_literal #7           LARL  R11,C370WTOB                                             0000199
+2  38     c2z_print c2_printf_literal #8           LHI   R10,16                                                   0000200
+2  38     c2z_print c2_printf_literal #9           TPUTL (R11),(R10),R,ASIS                                       0000201
+2  38     c2z_print c2_printf_literal #10          XC    0(75,R11),0(R11)                                         0000202
+2  40     c2z_strcpy c2_str_1             *                                                                       0000203
+2  40     c2z_strcpy c2_str_1 #100                 LARL  R9,C37F9                 /* Ln#- 40 fielda */            0000204
+2  40     c2z_strcpy c2_str_1 #101                 LARL  R8,C370EOF                                               0000205
+2  40     c2z_strcpy c2_str_1 #102                 MVC   0(1,R9),0(R8)                                            0000206
+2  40     c2z_strcpy c2_str_1 #103                 MVC   1(31,R9),0(R9)                                           0000207
+2  40     c2z_strcpy c2_str_1 #104                 LARL  R9,C37F9                 /* Ln#- 40 fielda */            0000208
+2  40     c2z_strcpy c2_str_1 #105                 LARL  R8,C37F42                                                0000209
+2  40     c2z_strcpy c2_str_1 #106                 MVC   0(13,R9),0(R8)                                           0000210
+2  40     c2z_strcpy c2_str_1 #107                 LARL  R9,C37F9                 /* Ln#- 40 fielda */            0000211
+2  40     c2z_strcpy c2_str_1 #108                 LARL  R8,C370EOF                                               0000212
+2  40     c2z_strcpy c2_str_1 #109                 MVC   14(1,R9),0(R8)                                           0000213
+2  41     c2z_print c2_printf_string                                    printf("fielda = %s ",fielda);
+2  41     c2z_print c2_printf_str #1               LARL  R8,C370WTOB                                              0000214
+2  41     c2z_print c2_printf_str #2               LARL  R7,L41                                                   0000215
+2  41     c2z_print c2_printf_str #3               MVC   0(9,R8),0(R7)                                            0000216
+2  41     c2z_print c2_printf_str #4               LHI   R10,9                                                    0000217
+2  41     c2z_print c2_printf NO[] #41    L41C     DS    0H                                                       0000218
+2  41     c2z_print c2_printf NO[] #42             LARL  R9,C370WTOB                                              0000219
+2  41     c2z_print c2_printf NO[] #43             LARL  R8,C37F9                 /* Ln#- 41 fielda */            0000220
+2  41     c2z_print c2_printf NO[] #44             MVC   9(13,R9),0(R8)                                           0000221
+2  41     c2z_print c2_printf NO[] #45             AHI   R10,13                                                   0000222
+2  41     c2z_print c2_printf NO[] #46             LARL  R11,C370WTOB                                             0000223
+2  41     c2z_print c2_printf NO[] #47             TPUTL (R11),(R10),R,ASIS                                       0000224
+2  41     c2z_print c2_printf NO[] #48             XC    0(75,R11),0(R11)                                         0000225
+2  43     c2z_strlen c2_strlen START                                    len = strlen(fielda);
+2  43     c2z_strlen c2_strlen #2                  SR    R1,R1                                                    0000226
+2  43     c2z_strlen c2_strlen #3                  SR    R2,R2                                                    0000227
+2  43     c2z_strlen c2_strlen #4                  LARL  R8,C37F9                 /* Ln#- 43 fielda */            0000228
+2  43     c2z_strlen c2_strlen #5                  LARL  R7,SPCTBL                                                0000229
+2  43     c2z_strlen c2_strlen #6                  TRT   0(L'C37F9,R8),0(R7)                                      0000230
+2  43     c2z_strlen c2_strlen #7                  BRC   8,L43A                                                   0000231
+2  43     c2z_strlen c2_strlen #8                  LARL  R2,C37F9                 /* Ln#- 43 fielda */            0000232
+2  43     c2z_strlen c2_strlen #9                  SR    R1,R2                                                    0000233
+2  43     c2z_strlen c2_strlen #10                 LR    R2,R1                                                    0000234
+2  43     c2z_strlen c2_strlen #11                 J     L43B                                                     0000235
+2  43     c2z_strlen c2_strlen #12        L43A     DS    0H                                                       0000236
+2  43     c2z_strlen c2_strlen #13                 LHI   R2,L'C37F9                                               0000237
+2  43     c2z_strlen c2_strlen #14        L43B     DS    0H                                                       0000238
+2  43     c2z_strlen c2_strlen #14a                LHI   R2,L'C37F9                                               0000239
+2  43     c2z_strlen c2_strlen #15                 LR    R5,R2                                                    0000240
+2  43     c2z_strlen c2_strlen #16                 LARL  R3,WKAR1                                                 0000241
+2  43     c2z_strlen c2_strlen #17                 ST    R5,4(,R3)                                                0000242
+2  43     c2z_strlen c2_strlen #18                 CVD   R5,0(R3)                                                 0000243
+2  43     c2z_strlen c2_strlen #19                 LARL  R4,C37F16                /* Ln#- 43 len */               0000244
+2  43     c2z_strlen c2_strlen #20                 ZAP   0(6,R4),0(8,R3)                                          0000245
+2  44     c2z_print c2_printf %d #42      *                                                                       0000246
+2  44     c2z_print c2_printf %d #43               LARL  R9,L44                                                   0000247
+2  44     c2z_print c2_printf %d #44               LARL  R8,C370WTOB                                              0000248
+2  44     c2z_print c2_printf %d #45               MVC   0(13,R8),0(R9)           /* Ln#- 44  printf */           0000249
+2  44     c2z_print c2_printf %d #46               LHI   R10,13                                                   0000250
+2  44     c2z_print c2_printf %d #47               LARL  R4,OUTBIG0                                               0000251
+2  44     c2z_print c2_printf %d #48               LARL  R5,EDMASK                                                0000252
+2  44     c2z_print c2_printf %d #49               MVC   0(15,R4),0(R5)                                           0000253
+2  44     c2z_print c2_printf %d #50               LARL  R4,OUTBIG0                                               0000254
+2  44     c2z_print c2_printf %d #51               LARL  R5,C37F16                                                0000255
+2  44     c2z_print c2_printf %d #52               ED    0(15,R4),0(R5)                                           0000256
+2  44     c2z_print c2_printf %d #53               LARL  R9,C370WTOB                                              0000257
+2  44     c2z_print c2_printf %d #54               LARL  R8,OUTBIG0                                               0000258
+2  44     c2z_print c2_printf %d #55               MVC   13(15,R9),0(R8)                                          0000259
+2  44     c2z_print c2_printf %d #56               AHI   R10,15                                                   0000260
+2  44     c2z_print c2_printf %d #57               TPUTL (R9),(R10),R,ASIS                                        0000261
+2  44     c2z_print c2_printf %d #58               XC    0(75,R11),0(R11)                                         0000262
+2  46     c2z_math c2_math_1 START                                      I = 0;
+2  46     c2z_math c2_math_1 #12                   LARL  R9,C37F15                /* Ln#- 46 I */                 0000263
+2  46     c2z_math c2_math_1 #13                   LHI   R5,0                                                     0000264
+2  46     c2z_math c2_math_1 #14                   LARL  R7,C370U                                                 0000265
+2  46     c2z_math c2_math_1 #15                   CVD   R5,0(R7)                                                 0000266
+2  46     c2z_math c2_math_1 #16                   LARL  R8,C370NWK1                                              0000267
+2  46     c2z_math c2_math_1 #17                   LARL  R7,C370U                                                 0000268
+2  46     c2z_math c2_math_1 #18                   ZAP   0(6,R8),0(8,R7)                                          0000269
+2  46     c2z_math c2_math_1 #19                   ZAP   0(6,R9),0(6,R8)                                          0000270
+2  47     c2z_strcpy c2_str_3 s < s                                     strcpy(sn_stack[I], fielda);
+2  47     c2z_strcpy c2_str_3 #6                   LARL  R8,C370NWK1                                              0000271
+2  47     c2z_strcpy c2_str_3 #7                   LARL  R7,C370ZERO                                              0000272
+2  47     c2z_strcpy c2_str_3 #8                   ZAP   0(6,R8),0(6,R7)                                          0000273
+2  47     c2z_strcpy c2_str_3 #9                   LARL  R6,A371T                 /* Ln#- 47 sn_stack */          0000274
+2  47     c2z_strcpy c2_str_3 #10         L47B     DS    0H                       /* Ln#- 47 str_3    */          0000275
+2  47     c2z_strcpy c2_str_3 #11                  LARL  R8,C370NWK1                                              0000276
+2  47     c2z_strcpy c2_str_3 #12b                 LARL  R7,C37F15                /* Ln#- 47 I */                 0000277
+2  47     c2z_strcpy c2_str_3 #13                  CP    0(6,R8),0(6,R7)                                          0000278
+2  47     c2z_strcpy c2_str_3 #14                  JLE   L47F                                                     0000279
+2  47     c2z_strcpy c2_str_3 #15                  LARL  R8,C370NWK1                                              0000280
+2  47     c2z_strcpy c2_str_3 #16                  LARL  R7,C370ONE                                               0000281
+2  47     c2z_strcpy c2_str_3 #17                  AP    0(6,R8),0(6,R7)                                          0000282
+2  47     c2z_strcpy c2_str_3 #18                  LAEY  R6,A371L(R0,R6)                                          0000283
+2  47     c2z_strcpy c2_str_3 #19                  JLU   L47B                                                     0000284
+2  47     c2z_strcpy c2_str_3 #20         L47F     DS    0H                       /* Ln#- 47 str_3    */          0000285
+2  47     c2z_strcpy c2_str_3 #21                  LARL  R8,C37F9                 /* Ln#- 47 fielda */            0000286
+2  47     c2z_strcpy c2_str_3 #22                  MVC   0(13,R6),0(R8)                                           0000287
+2  48     c2z_print c2_printf_string                                    printf("sn_stack I = %s\n",sn_stack[I]);
+2  48     c2z_print c2_printf_str #1               LARL  R8,C370WTOB                                              0000288
+2  48     c2z_print c2_printf_str #2               LARL  R7,L48                                                   0000289
+2  48     c2z_print c2_printf_str #3               MVC   0(13,R8),0(R7)                                           0000290
+2  48     c2z_print c2_printf_str #4               LHI   R10,13                                                   0000291
+2  48     c2z_print c2_printf_str[] #7             LARL  R6,A371T                                                 0000292
+2  48     c2z_print c2_printf_str[] #8             LARL  R9,C370NWK1                                              0000293
+2  48     c2z_print c2_printf_str[] #9             LARL  R8,C370ZERO                                              0000294
+2  48     c2z_print c2_printf_str[] #10            ZAP   0(6,R9),0(6,R8)                                          0000295
+2  48     c2z_print c2_printf_str[] #11   PR48A    DS    0H                                                       0000297
+2  48     c2z_print c2_printf_str[] #18            LARL  R9,C37F15                /* Ln#- 48 I */                 0000298
+2  48     c2z_print c2_printf_str[] #19            LARL  R8,C370NWK1                                              0000299
+2  48     c2z_print c2_printf_str[] #20            CP    0(6,R9),0(6,R8)                                          0000300
+2  48     c2z_print c2_printf_str[] #21            JLE   PR48E                                                    0000301
+2  48     c2z_print c2_printf_str[] #22            LARL  R9,C370NWK1                                              0000303
+2  48     c2z_print c2_printf_str[] #23            LARL  R8,C370ONE                                               0000304
+2  48     c2z_print c2_printf_str[] #24            AP    0(6,R9),0(6,R8)                                          0000305
+2  48     c2z_print c2_printf_str[] #25            LAEY  R6,A371L(R0,R6)                                          0000306
+2  48     c2z_print c2_printf_str[] #26            JLU   PR48A                                                    0000307
+2  48     c2z_print c2_printf_str[] #27   PR48E    DS    0H                                                       0000308
+2  48     c2z_print c2_printf_str[] #28            LARL  R9,C370WTOB                                              0000309
+2  48     c2z_print c2_printf_str[] #29            MVC   13(64,R9),0(R6)                                          0000310
+2  48     c2z_print c2_printf_str[] #30            AHI   R10,32                                                   0000311
+2  48     c2z_print c2_printf_str[] #32            LARL  R11,C370WTOB                                             0000312
+2  48     c2z_print c2_printf_str[] #33            TPUTL (R11),(R10),R,ASIS                                       0000313
+2  48     c2z_print c2_printf_str[] #34            XC    0(75,R11),0(R11)                                         0000314
+2  50     c2z_strlen c2_strlen START                                    len = strlen(sn_stack[I]);
+2  50     c2z_strlen c2_strlen Array #1            LARL  R9,C370NWK1                                              0000315
+2  50     c2z_strlen c2_strlen Array #2            LARL  R8,C370ZERO                                              0000316
+2  50     c2z_strlen c2_strlen Array #3            ZAP   0(6,R9),0(6,R8)                                          0000317
+2  50     c2z_strlen c2_strlen Array #4            LAEY  R6,A371T                 /* Ln#- 50 A371T */             0000318
+2  50     c2z_strlen c2_strlen Array #5   L50A     DS    0H                                                       0000319
+2  50     c2z_strlen c2_strlen Array #6            LARL  R9,C370NWK1                                              0000320
+2  50     c2z_strlen c2_strlen Array #7            LARL  R8,C37F15                /* Ln#- 50 I */                 0000321
+2  50     c2z_strlen c2_strlen Array #8            CP    0(6,R9),0(6,R8)                                          0000322
+2  50     c2z_strlen c2_strlen Array #9            JLE   L50B                                                     0000323
+2  50     c2z_strlen c2_strlen Array #10           LARL  R9,C370NWK1                                              0000324
+2  50     c2z_strlen c2_strlen Array #11           LARL  R8,C370ONE                                               0000325
+2  50     c2z_strlen c2_strlen Array #12           AP    0(6,R9),0(6,R8)                                          0000326
+2  50     c2z_strlen c2_strlen Array #13           LAEY  R6,A371L(R0,R6)                                          0000327
+2  50     c2z_strlen c2_strlen Array #14           JLU   L50A                                                     0000328
+2  50     c2z_strlen c2_strlen Array #15  L50B     DS    0H                                                       0000329
+2  50     c2z_strlen c2_strlen Array #16           LARL  R9,C370L80                                               0000330
+2  50     c2z_strlen c2_strlen Array #17           MVC   0(64,R9),0(R6)                                           0000331
+2  50     c2z_strlen c2_strlen Array #18           LAEY  R5,64                                                    0000332
+2  50     c2z_strlen c2_strlen Array #19           LARL  R7,C370U                                                 0000333
+2  50     c2z_strlen c2_strlen Array #20           CVD   R5,0(R7)                                                 0000334
+2  50     c2z_strlen c2_strlen Array #21           LARL  R8,C370NWK1                                              0000335
+2  50     c2z_strlen c2_strlen Array #22           LARL  R7,C370U                                                 0000336
+2  50     c2z_strlen c2_strlen Array #23           ZAP   0(6,R8),0(8,R7)                                          0000337
+2  50     c2z_strlen c2_strlen Array #24  L50C     DS    0H                                                       0000338
+2  50     c2z_strlen c2_strlen Array #25           LARL  R9,C370U                                                 0000339
+2  50     c2z_strlen c2_strlen Array #26           LARL  R8,C370NWK1                                              0000340
+2  50     c2z_strlen c2_strlen Array #27           ZAP   0(8,R9),2(4,R8)                                          0000341
+2  50     c2z_strlen c2_strlen Array #28           LARL  R8,C370U                                                 0000342
+2  50     c2z_strlen.c c2_strlen Array #29         CVB   R5,0(R8)                                                 0000343
+2  50     c2z_strlen.c c2_strlen Array #30         LARL  R8,C370L80                                               0000344
+2  50     c2z_strlen.c c2_strlen Array #31         IC    R0,0(R8,(R5))                                            0000345
+2  50     c2z_strlen.c c2_strlen Array #32         LARL  R9,C370L1                                                0000346
+2  50     c2z_strlen.c c2_strlen Array #33         STC   R0,0(0,R9)                                               0000347
+2  50     c2z_strlen.c c2_strlen Array #34         LARL  R9,C370L1                                                0000348
+2  50     c2z_strlen.c c2_strlen Array #35         LARL  R8,C370EOF                                               0000349
+2  50     c2z_strlen.c c2_strlen Array #36         CLC   0(1,R9),0(R8)                                            0000350
+2  50     c2z_strlen.c c2_strlen Array #37         JLE   L50D                                                     0000351
+2  50     c2z_strlen.c c2_strlen Array #38         LARL  R9,C370NWK1                                              0000352
+2  50     c2z_strlen.c c2_strlen Array #39         LARL  R8,C370ONE                                               0000353
+2  50     c2z_strlen.c c2_strlen Array #40         SP    0(6,R9),0(6,R8)                                          0000354
+2  50     c2z_strlen.c c2_strlen Array #41         JLU   L50C                                                     0000355
+2  50     c2z_strlen.c c2_strlen Array #42L50D     DS    0H                                                       0000356
+2  50     c2z_strlen.c c2_strlen Array #43         LARL  R9,C370NWK1                                              0000357
+2  50     c2z_strlen.c c2_strlen Array #44         LARL  R8,C370ONE                                               0000358
+2  50     c2z_strlen.c c2_strlen Array #45         SP    0(6,R9),0(6,R8)                                          0000359
+2  50     c2z_strlen.c c2_strlen Array #46         LARL  R9,C37F16                /* Ln#- 50len */                0000360
+2  50     c2z_strlen.c c2_strlen Array #47         LARL  R8,C370NWK1                                              0000361
+2  50     c2z_strlen.c c2_strlen Array #48         ZAP   0(6,R9),0(6,R8)                                          0000362
+2  51     c2z_print c2_printf %d #42      *                                                                       0000363
+2  51     c2z_print c2_printf %d #43               LARL  R9,L51                                                   0000364
+2  51     c2z_print c2_printf %d #44               LARL  R8,C370WTOB                                              0000365
+2  51     c2z_print c2_printf %d #45               MVC   0(18,R8),0(R9)           /* Ln#- 51  printf */           0000366
+2  51     c2z_print c2_printf %d #46               LHI   R10,18                                                   0000367
+2  51     c2z_print c2_printf %d #47               LARL  R4,OUTBIG0                                               0000368
+2  51     c2z_print c2_printf %d #48               LARL  R5,EDMASK                                                0000369
+2  51     c2z_print c2_printf %d #49               MVC   0(15,R4),0(R5)                                           0000370
+2  51     c2z_print c2_printf %d #50               LARL  R4,OUTBIG0                                               0000371
+2  51     c2z_print c2_printf %d #51               LARL  R5,C37F16                                                0000372
+2  51     c2z_print c2_printf %d #52               ED    0(15,R4),0(R5)                                           0000373
+2  51     c2z_print c2_printf %d #53               LARL  R9,C370WTOB                                              0000374
+2  51     c2z_print c2_printf %d #54               LARL  R8,OUTBIG0                                               0000375
+2  51     c2z_print c2_printf %d #55               MVC   18(15,R9),0(R8)                                          0000376
+2  51     c2z_print c2_printf %d #56               AHI   R10,15                                                   0000377
+2  51     c2z_print c2_printf %d #57               TPUTL (R9),(R10),R,ASIS                                        0000378
+2  51     c2z_print c2_printf %d #58               XC    0(75,R11),0(R11)                                         0000379
+2  53     c2z_math c2_math_1 START                                      ii = 0;
+2  53     c2z_math c2_math_1 #12                   LARL  R9,C37F23                /* Ln#- 53 ii */                0000380
+2  53     c2z_math c2_math_1 #13                   LHI   R5,0                                                     0000381
+2  53     c2z_math c2_math_1 #14                   LARL  R7,C370U                                                 0000382
+2  53     c2z_math c2_math_1 #15                   CVD   R5,0(R7)                                                 0000383
+2  53     c2z_math c2_math_1 #16                   LARL  R8,C370NWK1                                              0000384
+2  53     c2z_math c2_math_1 #17                   LARL  R7,C370U                                                 0000385
+2  53     c2z_math c2_math_1 #18                   ZAP   0(6,R8),0(8,R7)                                          0000386
+2  53     c2z_math c2_math_1 #19                   ZAP   0(6,R9),0(6,R8)                                          0000387
+2  54     c2z_strcpy c2_str_3 s < s                                     strcpy(array1[ii], fielda);
+2  54     c2z_strcpy c2_str_3 #6                   LARL  R8,C370NWK1                                              0000388
+2  54     c2z_strcpy c2_str_3 #7                   LARL  R7,C370ZERO                                              0000389
+2  54     c2z_strcpy c2_str_3 #8                   ZAP   0(6,R8),0(6,R7)                                          0000390
+2  54     c2z_strcpy c2_str_3 #9                   LARL  R6,A375T                 /* Ln#- 54 array1 */            0000391
+2  54     c2z_strcpy c2_str_3 #10         L54B     DS    0H                       /* Ln#- 54 str_3    */          0000392
+2  54     c2z_strcpy c2_str_3 #11                  LARL  R8,C370NWK1                                              0000393
+2  54     c2z_strcpy c2_str_3 #12b                 LARL  R7,C37F23                /* Ln#- 54 ii */                0000394
+2  54     c2z_strcpy c2_str_3 #13                  CP    0(6,R8),0(6,R7)                                          0000395
+2  54     c2z_strcpy c2_str_3 #14                  JLE   L54F                                                     0000396
+2  54     c2z_strcpy c2_str_3 #15                  LARL  R8,C370NWK1                                              0000397
+2  54     c2z_strcpy c2_str_3 #16                  LARL  R7,C370ONE                                               0000398
+2  54     c2z_strcpy c2_str_3 #17                  AP    0(6,R8),0(6,R7)                                          0000399
+2  54     c2z_strcpy c2_str_3 #18                  LAEY  R6,A375L(R0,R6)                                          0000400
+2  54     c2z_strcpy c2_str_3 #19                  JLU   L54B                                                     0000401
+2  54     c2z_strcpy c2_str_3 #20         L54F     DS    0H                       /* Ln#- 54 str_3    */          0000402
+2  54     c2z_strcpy c2_str_3 #21                  LARL  R8,C37F9                 /* Ln#- 54 fielda */            0000403
+2  54     c2z_strcpy c2_str_3 #22                  MVC   0(13,R6),0(R8)                                           0000404
+2  55     c2z_print c2_printf_string                                    printf("array1 = %s\n",array1[ii]);
+2  55     c2z_print c2_printf_str #1               LARL  R8,C370WTOB                                              0000405
+2  55     c2z_print c2_printf_str #2               LARL  R7,L55                                                   0000406
+2  55     c2z_print c2_printf_str #3               MVC   0(9,R8),0(R7)                                            0000407
+2  55     c2z_print c2_printf_str #4               LHI   R10,9                                                    0000408
+2  55     c2z_print c2_printf_str[] #7             LARL  R6,A375T                                                 0000409
+2  55     c2z_print c2_printf_str[] #8             LARL  R9,C370NWK1                                              0000410
+2  55     c2z_print c2_printf_str[] #9             LARL  R8,C370ZERO                                              0000411
+2  55     c2z_print c2_printf_str[] #10            ZAP   0(6,R9),0(6,R8)                                          0000412
+2  55     c2z_print c2_printf_str[] #11   PR55A    DS    0H                                                       0000414
+2  55     c2z_print c2_printf_str[] #18            LARL  R9,C37F23                /* Ln#- 55 ii */                0000415
+2  55     c2z_print c2_printf_str[] #19            LARL  R8,C370NWK1                                              0000416
+2  55     c2z_print c2_printf_str[] #20            CP    0(6,R9),0(6,R8)                                          0000417
+2  55     c2z_print c2_printf_str[] #21            JLE   PR55E                                                    0000418
+2  55     c2z_print c2_printf_str[] #22            LARL  R9,C370NWK1                                              0000420
+2  55     c2z_print c2_printf_str[] #23            LARL  R8,C370ONE                                               0000421
+2  55     c2z_print c2_printf_str[] #24            AP    0(6,R9),0(6,R8)                                          0000422
+2  55     c2z_print c2_printf_str[] #25            LAEY  R6,A375L(R0,R6)                                          0000423
+2  55     c2z_print c2_printf_str[] #26            JLU   PR55A                                                    0000424
+2  55     c2z_print c2_printf_str[] #27   PR55E    DS    0H                                                       0000425
+2  55     c2z_print c2_printf_str[] #28            LARL  R9,C370WTOB                                              0000426
+2  55     c2z_print c2_printf_str[] #29            MVC   9(64,R9),0(R6)                                           0000427
+2  55     c2z_print c2_printf_str[] #30            AHI   R10,32                                                   0000428
+2  55     c2z_print c2_printf_str[] #32            LARL  R11,C370WTOB                                             0000429
+2  55     c2z_print c2_printf_str[] #33            TPUTL (R11),(R10),R,ASIS                                       0000430
+2  55     c2z_print c2_printf_str[] #34            XC    0(75,R11),0(R11)                                         0000431
+2  57     c2z.incr c2_plus #1 START                                     I++;
+2  57     c2z_incr c2_plus #1                      LARL  R8,C37F15                /* Ln#- 57 I */                 0000432
+2  57     c2z_incr c2_plus #2                      LARL  R7,C370ONE               /* Ln#- 57 C370ONE */           0000433
+2  57     c2z_incr c2_plus #3                      AP    0(6,R8),0(6,R7)          /* Ln#- 57 ++       */          0000434
+2  58     c2z_strcpy c2_str_3 s < s                                     strcpy(sn_stack[I],fielda);
+2  58     c2z_strcpy c2_str_3 #6                   LARL  R8,C370NWK1                                              0000435
+2  58     c2z_strcpy c2_str_3 #7                   LARL  R7,C370ZERO                                              0000436
+2  58     c2z_strcpy c2_str_3 #8                   ZAP   0(6,R8),0(6,R7)                                          0000437
+2  58     c2z_strcpy c2_str_3 #9                   LARL  R6,A371T                 /* Ln#- 58 sn_stack */          0000438
+2  58     c2z_strcpy c2_str_3 #10         L58B     DS    0H                       /* Ln#- 58 str_3    */          0000439
+2  58     c2z_strcpy c2_str_3 #11                  LARL  R8,C370NWK1                                              0000440
+2  58     c2z_strcpy c2_str_3 #12b                 LARL  R7,C37F15                /* Ln#- 58 I */                 0000441
+2  58     c2z_strcpy c2_str_3 #13                  CP    0(6,R8),0(6,R7)                                          0000442
+2  58     c2z_strcpy c2_str_3 #14                  JLE   L58F                                                     0000443
+2  58     c2z_strcpy c2_str_3 #15                  LARL  R8,C370NWK1                                              0000444
+2  58     c2z_strcpy c2_str_3 #16                  LARL  R7,C370ONE                                               0000445
+2  58     c2z_strcpy c2_str_3 #17                  AP    0(6,R8),0(6,R7)                                          0000446
+2  58     c2z_strcpy c2_str_3 #18                  LAEY  R6,A371L(R0,R6)                                          0000447
+2  58     c2z_strcpy c2_str_3 #19                  JLU   L58B                                                     0000448
+2  58     c2z_strcpy c2_str_3 #20         L58F     DS    0H                       /* Ln#- 58 str_3    */          0000449
+2  58     c2z_strcpy c2_str_3 #21                  LARL  R8,C37F9                 /* Ln#- 58 fielda */            0000450
+2  58     c2z_strcpy c2_str_3 #22                  MVC   0(13,R6),0(R8)                                           0000451
+2  59     c2z_print c2_printf_string                                    printf("sn_stack 1 = %s\n",sn_stack[1]);
+2  59     c2z_print c2_printf_str #1               LARL  R8,C370WTOB                                              0000452
+2  59     c2z_print c2_printf_str #2               LARL  R7,L59                                                   0000453
+2  59     c2z_print c2_printf_str #3               MVC   0(13,R8),0(R7)                                           0000454
+2  59     c2z_print c2_printf_str #4               LHI   R10,13                                                   0000455
+2  59     c2z_print c2_printf_str[] #7             LARL  R6,A371T                                                 0000456
+2  59     c2z_print c2_printf_str[] #8             LARL  R9,C370NWK1                                              0000457
+2  59     c2z_print c2_printf_str[] #9             LARL  R8,C370ZERO                                              0000458
+2  59     c2z_print c2_printf_str[] #10            ZAP   0(6,R9),0(6,R8)                                          0000459
+2  59     c2z_print c2_printf_str[] #11   PR59A    DS    0H                                                       0000461
+2  59     c2z_print c2_printf_str[] #12            LAEY  R5,1                                                     0000462
+2  59     c2z_print c2_printf_str[] #13            LARL  R9,C370U                                                 0000463
+2  59     c2z_print c2_printf_str[] #14            CVD   R5,0(R9)                                                 0000464
+2  59     c2z_print c2_printf_str[] #15            LARL  R9,C370NWK2                                              0000465
+2  59     c2z_print c2_printf_str[] #16            LARL  R8,C370U                                                 0000466
+2  59     c2z_print c2_printf_str[] #17            ZAP   0(6,R9),0(8,R8)                                          0000467
+2  59     c2z_print c2_printf_str[] #19            LARL  R8,C370NWK1                                              0000468
+2  59     c2z_print c2_printf_str[] #20            CP    0(6,R9),0(6,R8)                                          0000469
+2  59     c2z_print c2_printf_str[] #21            JLE   PR59E                                                    0000470
+2  59     c2z_print c2_printf_str[] #22            LARL  R9,C370NWK1                                              0000472
+2  59     c2z_print c2_printf_str[] #23            LARL  R8,C370ONE                                               0000473
+2  59     c2z_print c2_printf_str[] #24            AP    0(6,R9),0(6,R8)                                          0000474
+2  59     c2z_print c2_printf_str[] #25            LAEY  R6,A371L(R0,R6)                                          0000475
+2  59     c2z_print c2_printf_str[] #26            JLU   PR59A                                                    0000476
+2  59     c2z_print c2_printf_str[] #27   PR59E    DS    0H                                                       0000477
+2  59     c2z_print c2_printf_str[] #28            LARL  R9,C370WTOB                                              0000478
+2  59     c2z_print c2_printf_str[] #29            MVC   13(64,R9),0(R6)                                          0000479
+2  59     c2z_print c2_printf_str[] #30            AHI   R10,32                                                   0000480
+2  59     c2z_print c2_printf_str[] #32            LARL  R11,C370WTOB                                             0000481
+2  59     c2z_print c2_printf_str[] #33            TPUTL (R11),(R10),R,ASIS                                       0000482
+2  59     c2z_print c2_printf_str[] #34            XC    0(75,R11),0(R11)                                         0000483
+2  61     c2z_math c2_math_1 START                                      ii = 1;
+2  61     c2z_math c2_math_1 #12                   LARL  R9,C37F23                /* Ln#- 61 ii */                0000484
+2  61     c2z_math c2_math_1 #13                   LHI   R5,1                                                     0000485
+2  61     c2z_math c2_math_1 #14                   LARL  R7,C370U                                                 0000486
+2  61     c2z_math c2_math_1 #15                   CVD   R5,0(R7)                                                 0000487
+2  61     c2z_math c2_math_1 #16                   LARL  R8,C370NWK1                                              0000488
+2  61     c2z_math c2_math_1 #17                   LARL  R7,C370U                                                 0000489
+2  61     c2z_math c2_math_1 #18                   ZAP   0(6,R8),0(8,R7)                                          0000490
+2  61     c2z_math c2_math_1 #19                   ZAP   0(6,R9),0(6,R8)                                          0000491
+2  62     c2z_strcpy c2_str_1 #900                 LARL  R9,C370NWK1                                              0000492
+2  62     c2z_strcpy c2_str_1 #901                 LARL  R8,C370ZERO                                              0000493
+2  62     c2z_strcpy c2_str_1 #902                 ZAP   0(6,R9),0(6,R8)                                          0000494
+2  62     c2z_strcpy c2_str_1 #903                 LARL  R6,A375T                 /* Ln#- 62 array1 */            0000495
+2  62     c2z_strcpy c2_str_1 #904        L62A     DS    0H                                                       0000496
+2  62     c2z_strcpy c2_str_1 #905                 LARL  R9,C370NWK1                                              0000497
+2  62     c2z_strcpy c2_str_1 #906                 LARL  R8,C37F23                /* Ln#- 62 ii */                0000498
+2  62     c2z_strcpy c2_str_1 #907                 CP    0(6,R9),0(6,R8)                                          0000499
+2  62     c2z_strcpy c2_str_1 #908                 JLE   L62B                                                     0000500
+2  62     c2z_strcpy c2_str_1 #909                 LARL  R9,C370NWK1                                              0000501
+2  62     c2z_strcpy c2_str_1 #910                 LARL  R8,C370ONE                                               0000502
+2  62     c2z_strcpy c2_str_1 #911                 AP    0(6,R9),0(6,R8)                                          0000503
+2  62     c2z_strcpy c2_str_1 #912                 LAEY  R6,A375L(R0,R6)          /* Ln#- 62 A375L */             0000504
+2  62     c2z_strcpy c2_str_1 #913                 JLU   L62A                                                     0000505
+2  62     c2z_strcpy c2_str_1 #914        L62B     DS    0H                                                       0000506
+2  62     c2z_strcpy c2_str_1 #914a                XC    0(32,R6),0(R6)                                           0000507
+2  62     c2z_strcpy c2_str_1 #915                 LARL  R9,C37F43                                                0000508
+2  62     c2z_strcpy c2_str_1 #916                 MVC   0(5,R6),0(R9)                                            0000509
+2  62     c2z_strcpy c2_str_1 #916a                LARL  R8,C370EOF                                               0000510
+2  62     c2z_strcpy c2_str_1 #916b                MVC   5(1,R6),0(R8)                                            0000511
+2  63     c2z_print c2_printf_string                                    printf("array1 = %s\n",array1[ii]);
+2  63     c2z_print c2_printf_str #1               LARL  R8,C370WTOB                                              0000512
+2  63     c2z_print c2_printf_str #2               LARL  R7,L63                                                   0000513
+2  63     c2z_print c2_printf_str #3               MVC   0(9,R8),0(R7)                                            0000514
+2  63     c2z_print c2_printf_str #4               LHI   R10,9                                                    0000515
+2  63     c2z_print c2_printf_str[] #7             LARL  R6,A375T                                                 0000516
+2  63     c2z_print c2_printf_str[] #8             LARL  R9,C370NWK1                                              0000517
+2  63     c2z_print c2_printf_str[] #9             LARL  R8,C370ZERO                                              0000518
+2  63     c2z_print c2_printf_str[] #10            ZAP   0(6,R9),0(6,R8)                                          0000519
+2  63     c2z_print c2_printf_str[] #11   PR63A    DS    0H                                                       0000521
+2  63     c2z_print c2_printf_str[] #18            LARL  R9,C37F23                /* Ln#- 63 ii */                0000522
+2  63     c2z_print c2_printf_str[] #19            LARL  R8,C370NWK1                                              0000523
+2  63     c2z_print c2_printf_str[] #20            CP    0(6,R9),0(6,R8)                                          0000524
+2  63     c2z_print c2_printf_str[] #21            JLE   PR63E                                                    0000525
+2  63     c2z_print c2_printf_str[] #22            LARL  R9,C370NWK1                                              0000527
+2  63     c2z_print c2_printf_str[] #23            LARL  R8,C370ONE                                               0000528
+2  63     c2z_print c2_printf_str[] #24            AP    0(6,R9),0(6,R8)                                          0000529
+2  63     c2z_print c2_printf_str[] #25            LAEY  R6,A375L(R0,R6)                                          0000530
+2  63     c2z_print c2_printf_str[] #26            JLU   PR63A                                                    0000531
+2  63     c2z_print c2_printf_str[] #27   PR63E    DS    0H                                                       0000532
+2  63     c2z_print c2_printf_str[] #28            LARL  R9,C370WTOB                                              0000533
+2  63     c2z_print c2_printf_str[] #29            MVC   9(64,R9),0(R6)                                           0000534
+2  63     c2z_print c2_printf_str[] #30            AHI   R10,32                                                   0000535
+2  63     c2z_print c2_printf_str[] #32            LARL  R11,C370WTOB                                             0000536
+2  63     c2z_print c2_printf_str[] #33            TPUTL (R11),(R10),R,ASIS                                       0000537
+2  63     c2z_print c2_printf_str[] #34            XC    0(75,R11),0(R11)                                         0000538
+2  65     c2z_math c2_math_1 START                                      ii = 0;
+2  65     c2z_math c2_math_1 #12                   LARL  R9,C37F23                /* Ln#- 65 ii */                0000539
+2  65     c2z_math c2_math_1 #13                   LHI   R5,0                                                     0000540
+2  65     c2z_math c2_math_1 #14                   LARL  R7,C370U                                                 0000541
+2  65     c2z_math c2_math_1 #15                   CVD   R5,0(R7)                                                 0000542
+2  65     c2z_math c2_math_1 #16                   LARL  R8,C370NWK1                                              0000543
+2  65     c2z_math c2_math_1 #17                   LARL  R7,C370U                                                 0000544
+2  65     c2z_math c2_math_1 #18                   ZAP   0(6,R8),0(8,R7)                                          0000545
+2  65     c2z_math c2_math_1 #19                   ZAP   0(6,R9),0(6,R8)                                          0000546
+2  66     c2z_strcmp c2_strcmp                                          ret = strcmp(array1[ii], fielda);
+2  66     c2z_strcmp c2_strcmp_3                                        ret = strcmp(array1[ii], fielda);
+2  66     c2z_strcmp c2_strcmp_3 #1       L66B     DS    0H                                                       0000547
+2  66     c2z_strcmp c2_strcmp_3 #2                LARL  R9,C370NWK2                                              0000548
+2  66     c2z_strcmp c2_strcmp_3 #3                LARL  R8,C370ZERO                                              0000549
+2  66     c2z_strcmp c2_strcmp_3 #4                ZAP   0(6,R9),0(6,R8)                                          0000550
+2  66     c2z_strcmp c2_strcmp_3 #5                LAY   R6,A375T                 /* Ln#- 66 array1 */            0000551
+2  66     c2z_strcmp c2_strcmp_3 #6       L66      DS    0H                                                       0000552
+2  66     c2z_strcmp c2_strcmp_3 #7                LARL  R9,C37F23                /* Ln#- 66 ii */                0000553
+2  66     c2z_strcmp c2_strcmp_3 #8                LARL  R8,C370NWK2                                              0000554
+2  66     c2z_strcmp c2_strcmp_3 #10               CP    0(6,R9),0(6,R8)                                          0000555
+2  66     c2z_strcmp c2_strcmp_3 #11               JLE   L66C                                                     0000556
+                                                   JLH   L66E
+2  66     c2z_strcmp c2_strcmp_3 #11a     L66D     DS    0H                                                       0000557
+2  66     c2z_strcmp c2_strcmp_3 #12               LARL  R9,C370NWK2                                              0000558
+2  66     c2z_strcmp c2_strcmp_3 #13               LARL  R8,C370ONE                                               0000559
+2  66     c2z_strcmp c2_strcmp_3 #14               AP    0(6,R9),0(6,R8)                                          0000560
+2  66     c2z_strcmp c2_strcmp_3 #14               LAY   R6,A375L(R0,R6)                                          0000561
+2  66     c2z_strcmp c2_strcmp_3 #15               JLU   L66                                                      0000562
+2  66     c2z_strcmp c2_strcmp_3 #16      L66C     DS    0H                                                       0000563
+2  66     c2z_strcmp c2_strcmp_3 #17               LARL  R9,C37F9                 /* Ln#- 66 fielda */            0000564
+2  66     c2z_strcmp c2_strcmp_3 #18               CLC   0(5,R6),0(R9)                                            0000565
+2  66     c2z_strcmp c2_strcmp_3 #19               JLE   L66G                                                     0000566
+2  66     c2z_strcmp c2_strcmp_3 #20               JLU   L66                                                      0000567
+                                          L66E     DS    0H    /* HIGH */
+                                                   LARL  R9,C37F25
+                                                   LARL  R8,C370ONE
+                                                   ZAP   0(6,R9),0(6,R8)
+                                                   J     L66F
+2  66     c2z_strcmp c2_strcmp_3 #21      L66G     DS    0H                                                       0000568
+2  66     c2z_strcmp c2_strcmp_3 #22               LARL  R9,C37F25                /* Ln#- 66 ret */               0000569
+2  66     c2z_strcmp c2_strcmp_3 #23               LARL  R8,C370ZERO                                              0000570
+2  66     c2z_strcmp c2_strcmp_3 #24               ZAP   0(6,R9),0(6,R8)                                          0000571
+2  66     c2z_strcmp c2_strcmp_3 #25      L66F     DS    0H                                                       0000572
+2  67     c2z_print c2_printf %d #42      *                                                                       0000573
+2  67     c2z_print c2_printf %d #43               LARL  R9,L67                                                   0000574
+2  67     c2z_print c2_printf %d #44               LARL  R8,C370WTOB                                              0000575
+2  67     c2z_print c2_printf %d #45               MVC   0(6,R8),0(R9)            /* Ln#- 67  printf */           0000576
+2  67     c2z_print c2_printf %d #46               LHI   R10,6                                                    0000577
+2  67     c2z_print c2_printf %d #47               LARL  R4,OUTBIG0                                               0000578
+2  67     c2z_print c2_printf %d #48               LARL  R5,EDMASK                                                0000579
+2  67     c2z_print c2_printf %d #49               MVC   0(15,R4),0(R5)                                           0000580
+2  67     c2z_print c2_printf %d #50               LARL  R4,OUTBIG0                                               0000581
+2  67     c2z_print c2_printf %d #51               LARL  R5,C37F25                                                0000582
+2  67     c2z_print c2_printf %d #52               ED    0(15,R4),0(R5)                                           0000583
+2  67     c2z_print c2_printf %d #53               LARL  R9,C370WTOB                                              0000584
+2  67     c2z_print c2_printf %d #54               LARL  R8,OUTBIG0                                               0000585
+2  67     c2z_print c2_printf %d #55               MVC   6(15,R9),0(R8)                                           0000586
+2  67     c2z_print c2_printf %d #56               AHI   R10,15                                                   0000587
+2  67     c2z_print c2_printf %d #57               TPUTL (R9),(R10),R,ASIS                                        0000588
+2  67     c2z_print c2_printf %d #58               XC    0(75,R11),0(R11)                                         0000589
+2  70     c2z_print c2_printf_literal                                   printf("End of ctest23\n");
+2  70     c2z_print c2_printf_literal #5  *                                                                       0000590
+2  70     c2z_print c2_printf_literal #6           MVC2  C370WTOB,L70                                             0000591
+2  70     c2z_print c2_printf_literal #7           LARL  R11,C370WTOB                                             0000592
+2  70     c2z_print c2_printf_literal #8           LHI   R10,14                                                   0000593
+2  70     c2z_print c2_printf_literal #9           TPUTL (R11),(R10),R,ASIS                                       0000594
+2  70     c2z_print c2_printf_literal #10          XC    0(75,R11),0(R11)                                         0000595
+2  72     c2z pass 3 punch C370EXIT #1    C370EXIT DS    0H                                                       0000596
+2  72     c2z pass 3 punch TGET #2                 LARL  R11,INBUF                                                0000597
+2  72     c2z pass 3 punch TGET #3                 LHI   R10,L'INBUF                                              0000598
+2  72     c2z pass 3 punch TGET #4                 LR    R1,R11                                                   0000599
+2  72     c2z pass 3 punch TGET #5                 OILH  R1,X'8000'                                               0000600
+2  72     c2z pass 3 punch TGET #6                 LR    R0,R10                                                   0000601
+2  72     c2z pass 3 punch TGET #7                 SVC   93                                                       0000602
+2  72     c2z pass 3 punch SUBEXIT #1              SUBEXIT                                                        0000603
+2  72     c2z pass 3 punch SUBEXIT #2     *                                                                       0000604
+2  73     c2z_eoj                         *                                                                       0000605
+2  73     c2z_eoj EQUREGS #1                       EQUREGS                                                        0000606
+2  73     c2z_eoj EQUREGS #2              *                                                                       0000607
+2  73     c2z_eoj STRLEN #1                        DC    0D                                                       0000608
+2  73     c2z_eoj STRLEN #2               SPCTBL   DC    256X'00'                                                 0000609
+2  73     c2z_eoj STRLEN #3                        ORG   SPCTBL+X'40'                                             0000610
+2  73     c2z_eoj STRLEN #4                        DC    X'FF'                                                    0000611
+2  73     c2z_eoj STRLEN #5                        ORG   ,                                                        0000612
+2  73     c2z_eoj OUTBIG0 #20                      DS    0H                              /* /* c2a gen variable   0000613
+2  73     c2z_eoj OUTBIG0 #21             OUTBIG0  DS    CL15                            /* /* c2a gen variable   0000614
+2  73     c2z_eoj OUTBIG0 #22                      DS    0H                              /* /* c2a gen variable   0000615
+2  73     c2z_eoj EDMASK #23              EDMASK   DC    X'40'                           /* /* c2a gen variable   0000616
+2  73     c2z_eoj EDMASK #24                       DC    X'20',X'20'                     /* /* c2a gen variable   0000617
+2  73     c2z_eoj EDMASK #25                       DC    X'6B'                           /* /* c2a gen variable   0000618
+2  73     c2z_eoj EDMASK #26                       DC    X'20',X'20',X'20'               /* /* c2a gen variable   0000619
+2  73     c2z_eoj EDMASK #27                       DC    X'6B'                           /* /* c2a gen variable   0000620
+2  73     c2z_eoj EDMASK #28                       DC    X'20',X'20',X'20'               /* /* c2a gen variable   0000621
+2  73     c2z_eoj EDMASK #29                       DC    X'6B'                           /* /* c2a gen variable   0000622
+2  73     c2z_eoj EDMASK #30                       DC    X'20',X'21'                     /* /* c2a gen variable   0000623
+2  73     c2z_eoj EDMASK #31                       DC    X'20'                           /* /* c2a gen variable   0000624
+2  73     c2z_eoj EDMASK #32                       DC    X'C3D9'                         /* /* c2a gen variable   0000625
+2  73     c2z_eoj EDMASK #33                       DS    0H                              /* /* c2a gen variable   0000626
+2  73     c2z_eoj EDMASK #34              *                                                                       0000627
+2  73     c2z_eoj                                  DS    0H                                                       0000628
+2  73     c2z_eoj                         WK_STRG  DC    CL8' '                                                   0000629
+2  73     c2z_eoj Char Literal #1         * Character Literals                                                    0000630
+2  73     c2z_eoj Char Literal #2         *                                                                       0000631
+2  73     c2z_eoj Char Literal #3         C37F42   DC    C'abcdefghijhkl'                                         0000632
+2  73     c2z_eoj Cbar Literal #4                  DS    0H                                                       0000633
+2  73     c2z_eoj Char Literal #3         C37F43   DC    C'98765'                                                 0000634
+2  73     c2z_eoj Cbar Literal #4                  DS    0H                                                       0000635
+2  73     c2z_eoj Char Literal #3         C37F44   DC    C'array1[ii], fielda'                                    0000636
+2  73     c2z_eoj Cbar Literal #4                  DS    0H                                                       0000637
+2  73     c2z_eoj Math Literal #7         *                                                                       0000638
+2  73     c2z_eoj Math Literal #8         C37F1    DC    PL6'80'               /* BUFSIZE  */                     0000639
+2  73     c2z_eoj Math Literal #8         C37F2    DC    PL6'6'                /* LINE_NUM  */                    0000640
+2  73     c2z_eoj Math Literal #8         C37F3    DC    PL6'21'               /* TOKEN_LEN  */                   0000641
+2  73     c2z_eoj Math Literal #8         C37F4    DC    PL6'64'               /* VAR_NAME  */                    0000642
+2  73     c2z_eoj Math Literal #8         C37F5    DC    PL6'33'               /* LLEN  */                        0000643
+2  73     c2z_eoj Math Literal #8         C37F6    DC    PL6'30'               /* MAX_VARS  */                    0000644
+2  73     c2z_eoj Math Literal #8         C37F14   DC    PL6'0'                /* fieldb  */                      0000645
+2  73     c2z_eoj Math Literal #8         C37F15   DC    PL6'0'                /* I  */                           0000646
+2  73     c2z_eoj Math Literal #8         C37F16   DC    PL6'0'                /* len  */                         0000647
+2  73     c2z_eoj Math Literal #8         C37F17   DC    PL6'0'                /* xyz  */                         0000648
+2  73     c2z_eoj Math Literal #8         C37F18   DC    PL6'0'                /* def  */                         0000649
+2  73     c2z_eoj Math Literal #8         C37F19   DC    PL6'0'                /* ghi  */                         0000650
+2  73     c2z_eoj Math Literal #8         C37F20   DC    PL6'0'                /* jkl  */                         0000651
+2  73     c2z_eoj Math Literal #8         C37F21   DC    PL6'0'                /* mno  */                         0000652
+2  73     c2z_eoj Math Literal #8         C37F22   DC    PL6'0'                /* pqr  */                         0000653
+2  73     c2z_eoj Math Literal #8         C37F23   DC    PL6'0'                /* ii  */                          0000654
+2  73     c2z_eoj Math Literal #8         C37F25   DC    PL6'0'                /* ret  */                         0000655
+2  73     c2z_eoj Math Literal #8         C37F31   DC    PL6'0'                /* A372W  */                       0000656
+2  73     c2z_eoj Math Literal #8         C37F37   DC    PL6'0'                /* A374W  */                       0000657
+2  73     c2z_eoj Math Literal #8         argc     DC    PL6'0'                /* argc  */                        0000658
+2  73     c2z_eoj Math Literal #8         NULL     DC    PL6'-1'               /* NULL  */                        0000659
+2  73     c2z_eoj GLOBAL #1                        DS    0H                                                       0000660
+2  73     c2z_eoj GLOBAL #2               *                                                                       0000661
+2  73     c2z_eoj GLOBAL #3               * Global Variables                                                      0000662
+2  73     c2z_eoj GLOBAL #4               *                                                                       0000663
+2  73     c2z_eoj c2_eoj GLOBAL #7        L38      DC    C'Hello Z390 World '                                     0000664
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000665
+2  73     c2z_eoj c2_eoj GLOBAL #7        L41      DC    C'fielda =  '                                            0000666
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000667
+2  73     c2z_eoj c2_eoj GLOBAL #7        L44      DC    C'len fielda =  '                                        0000668
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000669
+2  73     c2z_eoj c2_eoj GLOBAL #7        L48      DC    C'sn_stack I =  '                                        0000670
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000671
+2  73     c2z_eoj c2_eoj GLOBAL #7        L51      DC    C'len sn_stack[I] =  '                                   0000672
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000673
+2  73     c2z_eoj c2_eoj GLOBAL #7        L55      DC    C'array1 =  '                                            0000674
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000675
+2  73     c2z_eoj c2_eoj GLOBAL #7        L59      DC    C'sn_stack 1 =  '                                        0000676
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000677
+2  73     c2z_eoj c2_eoj GLOBAL #7        L63      DC    C'array1 =  '                                            0000678
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000679
+2  73     c2z_eoj c2_eoj GLOBAL #7        L67      DC    C'ret =  '                                               0000680
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000681
+2  73     c2z_eoj c2_eoj GLOBAL #7        L70      DC    C'End of ctest23 '                                       0000682
+2  73     c2z_eoj c2_eoj GLOBAL #8                 DS    0H                                                       0000683
+2  73     c2z_eoj c2_eoj GLOBAL #11       A371T    DS    30CL(A371L)                                              0000684
+2  73     c2z_eoj c2_eoj GLOBAL #12       *                                                                       0000685
+2  73     c2z_eoj c2_eoj GLOBAL #12a      C37F26   DS    PL6'0'                                                   0000686
+2  73     c2z_eoj c2_eoj GLOBAL #11       A373T    DS    30CL(A373L)                                              0000687
+2  73     c2z_eoj c2_eoj GLOBAL #12       *                                                                       0000688
+2  73     c2z_eoj c2_eoj GLOBAL #12a      C37F32   DS    PL6'0'                                                   0000689
+2  73     c2z_eoj c2_eoj GLOBAL #11       A375T    DS    30CL(A375L)                                              0000690
+2  73     c2z_eoj c2_eoj GLOBAL #12       *                                                                       0000691
+2  73     c2z_eoj c2_eoj GLOBAL #12a      C37F38   DS    PL6'0'                                                   0000692
+2  73     c2z_eoj c2_eoj GLOBAL #13                DS    0H                                                       0000693
+2  73     c2z_eoj c2_eoj GLOBAL #14       A372T    DC    30PL6'0'                                                 0000694
+2  73     c2z_eoj c2_eoj GLOBAL #15       *                                                                       0000695
+2  73     c2z_eoj c2_eoj GLOBAL #13                DS    0H                                                       0000696
+2  73     c2z_eoj c2_eoj GLOBAL #14       A374T    DC    30PL6'0'                                                 0000697
+2  73     c2z_eoj c2_eoj GLOBAL #15       *                                                                       0000698
+2  73     c2z_eoj c2_eoj STRUCTURE #3              DS    0H                                                       0000699
+2  73     c2z_eoj c2_eoj GLOBAL #20       *                                                                       0000700
+2  73     c2z_eoj c2_eoj GLOBAL #22       *                                                                       0000701
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F7    DC    CL80' '                                                  0000702
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F9    DC    CL13' '                                                  0000703
+2  73     c2z_eoj c2_eoj GLOBAL #21                DS    0H                                                       0000704
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F11   DC    CL10' '                                                  0000705
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F13   DC    CL32' '                                                  0000706
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F28   DC    CL64' '                                                  0000707
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F34   DC    CL64' '                                                  0000708
+2  73     c2z_eoj c2_eoj GLOBAL #23       C37F40   DC    CL64' '                                                  0000709
+2  73     c2z_eoj c2_eoj GLOBAL #23       argv     DC    CL32' '                                                  0000710
+2  73     c2z_eoj c2_eoj Local Varialbles *                                                                       0000711
+2  73     c2z_eoj c2_eoj Local Varialbles * Local Variables                                                       0000712
+2  73     c2z_eoj c2_eoj Local Varialbles *                                                                       0000713
+2  73     c2z_eoj c2_eoj Local Varialbles          DS    0H                                                       0000714
+2  73     c2z_eoj c2_eoj Local Varialbles *                                                                       0000715
+2  73     c2z Parser Var #1                        LTORG                                                          0000716
+2  73     c2z Parser Var #4                        DS    0H                                                       0000717
+2  73     c2z Parser Var #5               C370L1   DC    C' '                            /* c2z gen variable  */  0000718
+2  73     c2z Parser Var #6                        DS    0H                                                       0000719
+2  73     c2z Parser Var #7               C370L2   DC    C' '                            /* c2z gen variable  */  0000720
+2  73     c2z Parser Var #20                       DS    0H                              /* c2z gen variable  */  0000721
+2  73     c2z Parser Var #21              C370L80  DC    CL80' '                         /* c2z gen variable  */  0000722
+2  73     c2z Parser Var #60                       DS    0H                              /* c2z gen variable  */  0000723
+2  73     c2z Parser Var #61              C370ZERO DC    PL6'0'                          /* c2z gen variable  */  0000724
+2  73     c2z Parser Var #62                       DS    0H                              /* c2z gen variable  */  0000725
+2  73     c2z Parser Var #63              C370ONE  DC    PL6'1'                          /* c2z gen variable  */  0000726
+2  73     c2z Parser Var #94                       DS    0H                              /* c2z gen variable  */  0000727
+2  73     c2z Parser Var #95              C370U    DS    D                               /* c2z gen variable  */  0000728
+2  73     c2z Parser Var #96                       DS    0H                              /* c2z gen variable  */  0000729
+2  73     c2z Parser Var #97              C370NWK1 DC    PL6'0'                          /* c2z gen variable  */  0000730
+2  73     c2z Parser Var #50a                      DS    0H                              /* c2z gen variable  */  0000731
+2  73     c2z Parser Var #50b             C370NWK2 DC    PL6'0'                          /* c2z gen variable  */  0000732
+2  73     c2z Parser Var #51a                      DS    0H                              /* c2z gen variable  */  0000733
+2  73     c2z Parser Var #51b             INBUF     DC    CL70' '                        /* c2z gen variable  */  0000734
+2  73     c2z Parser Var #102                      DS    0H                              /* c2z gen variable  */  0000735
+2  73     c2z Parser Var #103             C370B1   DC    C' '                            /* c2z gen variable  */  0000736
+2  73     c2z Parser Var #62a                      DS    0H                              /* c2z gen variable  */  0000737
+2  73     c2z Parser Var #62b             WKAR1    DC    C' '                            /* c2z gen variable  */  0000738
+2  73     c2z Parser Var #142                      DS    0H                              /* c2z gen variable  */  0000739
+2  73     c2z Parser Var #143             C370EOF  DC    X'0'                            /* c2z gen variable  */  0000740
+2  73     c2z Parser Var #300             *                                                                       0000741
+2  73     c2z Parser Var #301                      DS    0H                              /* c2z gen variable  */  0000742
+2  73     c2z Parser Var #302             C370WTO  DC    AL2(C370WTOE-*,0)               /* c2z gen variable  */  0000743
+2  73     c2z Parser Var #302             C370WTOB DC    CL78' '                         /* c2z gen variable  */  0000744
+2  73     c2z Parser Var #303             C370WTOE EQU   *                               /* c2z gen variable  */  0000745
+2  73     c2z Parser Var #303             C370WTOL EQU   *-C370WTOB                      /* c2z gen variable  */  0000746
+2  73     c2z Parser Var #304             *                                                                       0000747
+2  73     c2z Parser Var #112             *                                                                       0000748
+2  73     c2z_eoj c2_eoj char array #1    A371N    DSECT                          /* Ln#- 73 */                   0000749
+2  73     c2z_eoj c2_eoj char array #2    A371A    DS    CL64' '                                                  0000750
+2  73     c2z_eoj.c c2_eoj char array #3  A371L    EQU   *-A371N                                                  0000751
+2  73     c2z_eoj.c c2_eoj char array #4           DS    0H                                                       0000752
+2  73     c2z_eoj.c c2_eoj char array #5  *                                                                       0000753
+2  73     c2z_eoj c2_eoj char array #1    A373N    DSECT                          /* Ln#- 73 */                   0000754
+2  73     c2z_eoj c2_eoj char array #2    A373A    DS    CL64' '                                                  0000755
+2  73     c2z_eoj.c c2_eoj char array #3  A373L    EQU   *-A373N                                                  0000756
+2  73     c2z_eoj.c c2_eoj char array #4           DS    0H                                                       0000757
+2  73     c2z_eoj.c c2_eoj char array #5  *                                                                       0000758
+2  73     c2z_eoj c2_eoj char array #1    A375N    DSECT                          /* Ln#- 73 */                   0000759
+2  73     c2z_eoj c2_eoj char array #2    A375A    DS    CL64' '                                                  0000760
+2  73     c2z_eoj.c c2_eoj char array #3  A375L    EQU   *-A375N                                                  0000761
+2  73     c2z_eoj.c c2_eoj char array #4           DS    0H                                                       0000762
+2  73     c2z_eoj.c c2_eoj char array #5  *                                                                       0000763
+2  73     c2z_eoj.c c2_eoj int array #1   A372N    DSECT                          /* Ln#- 73 */                   0000764
+2  73     c2z_eoj.c c2_eoj int array #2   A372A    DS    PL6'0'                                                   0000765
+2  73     c2z_eoj.c c2_eoj int array #3   A372L    EQU   *-A372N                                                  0000766
+2  73     c2z_eoj.c c2_eoj int array #5   *                                                                       0000767
+2  73     c2z_eoj.c c2_eoj int array #1   A374N    DSECT                          /* Ln#- 73 */                   0000768
+2  73     c2z_eoj.c c2_eoj int array #2   A374A    DS    PL6'0'                                                   0000769
+2  73     c2z_eoj.c c2_eoj int array #3   A374L    EQU   *-A374N                                                  0000770
+2  73     c2z_eoj.c c2_eoj int array #5   *                                                                       0000771
+2  73     c2z_eoj c2_eoj TN3270                    TN3270 SYMBOLS DEFINE TN3290 CONTROL AND ATTRIBUTE CODES       0000772
+2  73     c2z_eoj c2_eoj GUAM                      GUAM   SYMBOLS DEFINE GUI MCS, SCREEN, AND GRAPH CODES         0000773
+2  73     c2z_eoj c2_eoj End of Parser             END                                                            0000774
+2  73     c2_debug                                                    }
+
+
+---------- GOTO -------------------
+
+
+---------- Define -------------------
+
+
+---------- fopen --------------------
+
+
+---------- fclose -------------------
+
+
+---------- functions ----------------
+
+Rct   Function                 CName          Start  Sv_Var    fd1         fd2          fd3
+----  -----------------------  -------------  -----  --------  ----------  -----------  ------------
+
+
+---------- constant -----------------
+
+
+-----------  Dynamic Character Literals  ---------
+Rct     Cname       Value     Lgth  Literal
+
+
+
+----------------  Character Literals  --------------
+Rct     Cname       Value               Lgth     Type
+40      C37F42      abcdefghijhkl         13      3         0
+62      C37F43      98765                 5       3         1
+66      C37F44      array1[ii], fielda    18      3         1
+
+
+
+------------------------------ Global Variables -------------------------------
+Rec     Name                   CName         Type  Lgth  Clgth   ID   Value   Literal
+-----  ----------------------  ------------  ----  ----  ----    --   ------  -------------
+2      BUFSIZE                 C37F1           I     0     0      1    80        
+3      LINE_NUM                C37F2           I     0     0      1    6         
+4      TOKEN_LEN               C37F3           I     0     0      1    21        
+5      VAR_NAME                C37F4           I     0     0      1    64        
+6      LLEN                    C37F5           I     0     0      1    33        
+8      MAX_VARS                C37F6           I     0     0      1    30        
+10     r_string                C37F7           C     80    80     1              
+11     fielda                  C37F9           C     13    13     3    32        
+12     fieldc                  C37F11          C     10    0      3    10        
+13     varname                 C37F13          C     32    0      3    32        
+14     fieldb                  C37F14          I     0     0      1    0         
+15     I                       C37F15          I     0     1      1    0         
+16     len                     C37F16          I     0     0      1    0         
+17     xyz                     C37F17          I     0     0      1    0         
+18     def                     C37F18          I     0     0      1    0         
+19     ghi                     C37F19          I     0     0      1    0         
+20     jkl                     C37F20          I     0     0      1    0         
+21     mno                     C37F21          I     0     0      1    0         
+22     pqr                     C37F22          I     0     0      1    0         
+23     ii                      C37F23          I     0     0      1    0         
+24     ret                     C37F25          I     0     0      1    0         
+26     sn_stack                C37F26          A     64    0      0              
+26     A371A                   C37F27          B     0     0      0              
+26     A371W                   C37F28          C     64    0      0              
+27     sv_stack                C37F29          G     0     0      0              
+27     A372A                   C37F30          B     0     0      0              
+27     A372W                   C37F31          I     0     0      0              
+29     in_stack                C37F32          A     64    0      0              
+29     A373A                   C37F33          B     0     0      0              
+29     A373W                   C37F34          C     64    0      0              
+30     iv_stack                C37F35          G     0     0      0              
+30     A374A                   C37F36          B     0     0      0              
+30     A374W                   C37F37          I     0     0      0              
+32     array1                  C37F38          A     64    0      0              
+32     A375A                   C37F39          B     0     0      0              
+32     A375W                   C37F40          C     64    0      0              
+35     argc                    argc            I     0     0      0              
+35     argv                    argv            C     32    0      0              
+38     L38                                     L     16    0      5              Hello Z390 World
+41     L41                                     L     9     0      5              fielda = 
+44     L44                                     L     13    0      5              len fielda = 
+48     L48                                     L     13    0      5              sn_stack I = 
+51     L51                                     L     18    0      5              len sn_stack[I] = 
+55     L55                                     L     9     0      5              array1 = 
+59     L59                                     L     13    0      5              sn_stack 1 = 
+63     L63                                     L     9     0      5              array1 = 
+67     L67                                     L     6     0      5              ret = 
+70     L70                                     L     14    0      5              End of ctest23
+73     NULL                    NULL            I     0     0      1    -1        
+
+Total Global Variables = 49
+
+
+------------------------------------ Local Variables ------------------------------------------
+Rec     Name                   CName          Function         Type  Lgth  Clgth   ID      Value/Literal
+-----  ----------------------  -------------  ---------------  ----  ----  -----   ---     -------------
+
+Total Local Variables = 0
+
+
+---------- includes -----------------
+
+
+-------------------------------- IF table -----------------------------------
+Rec     Level    EOF1    ELSE1   EOF2   ELSE2   Code 
+-----  -------  ------  ------  ------ -------  -------------------------------
+
+
+---------- while table --------------
+
+
+----------   for table --------------
+
+
+----------   switch table --------------
+
+
+---------- Structure Usages -----------
+gw_variables         Global Variables   - 49
+lw_variables         Local Variables    - 0
+Function Usage     - 0
+Structure Usage    - 0
+Constant Usage     - 0
+Character literals - 3
+File Open's        - 0
+fs_map             -  Map defines       - 0
+fs_field           -  Field defines     - 0
+

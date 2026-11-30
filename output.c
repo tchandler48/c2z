@@ -21,8 +21,6 @@ void get_prnstring()
   pi = e_pos;
   ch = p_string[pi];
 
-printf("get_prnstring Start\n");
-
   if(ch == ':')
   {
     printf("\n");
@@ -48,8 +46,6 @@ printf("get_prnstring Start\n");
     ch = p_string[pi];
   }
   xstring[si] = '\0';
-
-printf("get_prnstring xstring = %s\n",xstring);
 
   pi++;
   pi = iswhite(pi);

@@ -756,6 +756,7 @@ void c2z_math_start()
       src_line();
       strcpy(trace_1, "c2z_arth #718");
       trace_rec_3();
+      work_use_ct[82]++;
     }
     
     strcpy(a_string, "L");
@@ -1134,6 +1135,7 @@ void c2z_math_start()
           src_line();
           strcpy(trace_1, "c2z_arth c2_math_start #815");
           trace_rec_3();
+          work_use_ct[82]++;
           
           strcpy(a_string, "         MVC   ");
           strcat(a_string,"0(");
@@ -1205,6 +1207,7 @@ void c2z_math_start()
       src_line();
       strcpy(trace_1, "c2z_arth c2_math_start #016");
       trace_rec_3();
+      work_use_ct[82]++;
       
       strcpy(a_string, "         ZAP   0(6,R9),0(6,R8)");
       src_line();

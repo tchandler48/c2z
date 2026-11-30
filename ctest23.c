@@ -21,6 +21,7 @@
    int  mno;
    int  pqr;
    int  ii;
+   int  ret = 0;
   
    char sn_stack[MAX_VARS][VAR_NAME];
     int sv_stack[MAX_VARS];
@@ -53,19 +54,23 @@ int main(int argc, char *argv[])
   strcpy(array1[ii], fielda);
   printf("array1 = %s\n",array1[ii]);
 
-
   I++;
   strcpy(sn_stack[I],fielda);
   printf("sn_stack 1 = %s\n",sn_stack[1]);
 
-
- 
-
   ii = 1;
   strcpy(array1[ii], "98765");
-  printf("array1 = %s\n",array1[ii];
+  printf("array1 = %s\n",array1[ii]);
   
- 
+  strcpy(fielda, "98765");
+  ii = 0;
+  ret = strcmp(array1[ii], fielda);
+  printf("ret #1 = %d\n",ret);
+
+  strcpy(fielda, "123456");
+  ii = 0;
+  ret = strcmp(array1[ii], fielda);
+  printf("ret #2 = %d\n",ret);
 
 
   printf("End of ctest23\n");

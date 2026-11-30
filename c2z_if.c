@@ -2512,12 +2512,9 @@ if_end2_1:
 * ************************************************** */
 void if_case_3() 						/* >  */
 {
-  if (traceflg == 1) 
-  {
-    strcpy(trace_1, "c2z_if if_case_3");
-    trace_rec_1();
-  }
-
+  strcpy(trace_1, "c2z_if if_case_3");
+  trace_rec_1();
+  
   char ch;
   char field1[VAR_LGTH];
   char field1a[VAR_LGTH];
@@ -2768,12 +2765,9 @@ void if_case_3() 						/* >  */
 * ************************************************** */
 void if_case_4() 			/* <  */
 {
-  if (traceflg == 1) 
-  {
-    strcpy(trace_1, "c2z_if.c if_case_4 START");
-    trace_rec_1();
-  }
-
+  strcpy(trace_1, "c2z_if if_case_4 START");
+  trace_rec_1();
+  
   char *p, *p4;
   char ch;
   char field1[VAR_LGTH];
@@ -2816,12 +2810,9 @@ void if_case_4() 			/* <  */
 
   if ((complex_if == 1) || (complex_if == 2)) 
   {
-    if (traceflg == 1) 
-    {
-      strcpy(trace_1, "c2z_if.c if_case_4 subroutine #1 START");
-      trace_rec_1();
-    }
-
+    strcpy(trace_1, "c2z_if if_case_4 subroutine #1 START");
+    trace_rec_1();
+    
     pi = 0;
     ch = p_string[pi];
     while (ch != '(') 
@@ -3366,12 +3357,9 @@ void if_case_4() 			/* <  */
 
   if (complex_if == 0) 
   {
-    if (traceflg == 1) 
-    {
-      strcpy(trace_1, "c2z_if.c if_case_4 subroutine #2 START");
-      trace_rec_1();
-    }
-
+    strcpy(trace_1, "c2z_if if_case_4 subroutine #2 START");
+    trace_rec_1();
+    
     pi = 0;
     ch = p_string[pi];
     while (ch != '(') 

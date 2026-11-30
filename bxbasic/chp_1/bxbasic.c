@@ -147,6 +147,7 @@ void get_token()
   int x=line_ndx;
 
   strcpy(p_string, array1[line_ndx]);
+
   stlen = strlen(p_string);  
   ch = p_string[pi];
  
@@ -156,12 +157,10 @@ void get_token()
     ch = p_string[pi];
   }
 
- 
-  if(pi == stlen)
+   if(pi == stlen)
   {
     a_bort(ab_code, x);
   }
-
 
   while(isupper(ch))
   {
@@ -171,6 +170,7 @@ void get_token()
     ch = p_string[pi];
   }
   token[ti] = '\0';
+printf("get_token token = %s\n",token);
 }
 
 
@@ -281,35 +281,47 @@ void get_prnstring()
 }
 
 
+
 void go_to()
 {
   char ch;
-  char gtl_holder[VAR_NAME];
-  int pi=0;
-  int lh=0;
-  int ab_code;
-  int xtest;
-  int stlen;
-  int x=line_ndx;
-  int z = 0;
- 
+  char gtl_holder[4];
+   int pi;
+   int lh = 0;
+   int ab_code=8;
+   int xtest;
+   int stlen;
+   int x=line_ndx;
+   int I;
+   int ret;
+   int x3;
+
+  ch = ' ';
   gtl_holder[0] = '\0';
   ch = p_string[pi];
-  while(isdigit(ch))
+  while(ch != ' ')
   {
     ch = p_string[pi];
     pi++;
   }
 
-  pi++;
-  ch = p_string[pi];
-  while(isupper(ch))
+  while(ch == ' ')
   {
     ch = p_string[pi];
     pi++;
   }
 
-  ch = p_string[pi];
+  while(ch != ' ')
+  {
+    ch = p_string[pi];
+    pi++;
+  }
+
+  while(ch == ' ')
+  {
+    ch = p_string[pi];
+    pi++;
+  }
 
   while(isdigit(ch))
   {
@@ -319,17 +331,31 @@ void go_to()
     ch = p_string[pi];
   }
   gtl_holder[lh] = '\0';
-printf("goto gtl_holer = %s\n",gtl_holder);
 
-printf("goto z = %d\n",z);
-  z--;
-  z--;
-  pi = z;
+  pi = 0;
+  xtest = 99;
+  while(pi < nrows)
+  {
+    printf("goto #1 gtl_holder = %s\n",gtl_holder);
+    printf("goto #2 array2 = %s\n",array2[pi]);
+    xtest = strcmp(array2[pi], gtl_holder);
 
-printf("goto pi = %d\n",pi);
+    if(xtest == 0)
+    {
+       goto end_test;
+    }
+  }
 
+end_test:
+
+  pi--;
   line_ndx = pi;
 }
+
+
+
+
+
 
 
 

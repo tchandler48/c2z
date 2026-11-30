@@ -943,7 +943,7 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #1");
     trace_rec_3();
     
-    strcpy(a_string, "         LARL  R9,C370NWK2");
+    strcpy(a_string, "         LARL  R9,C370NWK3");
     src_line();
     strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #2");
     trace_rec_3();
@@ -958,15 +958,16 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #4");
     trace_rec_3();
     
-    strcpy(a_string, "         LAY   R6,");
+/*
+    strcpy(a_string, "         LAEY  R6,");
     strcat(a_string, field7);
     strcpy(wk_remark, " ");
     strcat(wk_remark, field2);
-    strcat(wk_remark, " */");
+    strcat(wk_remark, " ");
     write_remark();
     strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #5");
     trace_rec_3();
-    
+*/    
     strcpy(a_string, "L");
     snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
     strcat(a_string, wk_strg);
@@ -975,95 +976,19 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     src_line();
     strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #6");
     trace_rec_3();
-    
-    strcpy(a_string, "         LARL  R9,");
-    strcat(a_string, field3a);
-    strcpy(wk_remark, " ");
-    strcat(wk_remark, field3);
-    strcat(wk_remark, " */");
-    write_remark();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #7");
-    trace_rec_3();
-    
-    strcpy(a_string, "         LARL  R8,C370NWK2");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #8");
-    trace_rec_3();
-    
-    strcpy(a_string, "         CP    0(6,R9),0(6,R8)");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #10");
-    trace_rec_3();
-    
-    strcpy(a_string, "         JLE   L");
-    snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
-    strcat(a_string, wk_strg);
-    strcat(a_string, "C");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #11");
-    trace_rec_3();
-    
-    strcpy(a_string, "L");
-    snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
-    strcat(a_string, wk_strg);
-    strcat(a_string, "D");
-    check_length();
-    strcat(a_string, "DS    0H");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #11a");
-    trace_rec_3();
-    
-    strcpy(a_string, "         LARL  R9,C370NWK2");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #12");
-    trace_rec_3();
-   
-    strcpy(a_string, "         LARL  R8,C370ONE");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #13");
-    trace_rec_3();
-    
-    strcpy(a_string, "         AP    0(6,R9),0(6,R8)");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #14");
-    trace_rec_3();
-    
-    strcpy(a_string, "         LAY   R6,");
-    strcat(a_string, field6);
-    strcat(a_string, "(R0,R6)");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #14");
-    trace_rec_3();
-    
-    strcpy(a_string, "         JLU   L");
-    snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
-    strcat(a_string, wk_strg);
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #15");
-    trace_rec_3();
-    
-    strcpy(a_string, "L");
-    snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
-    strcat(a_string, wk_strg);
-    strcat(a_string, "C");
-    check_length();
-    strcat(a_string, "DS    0H");
-    src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #16");
-    trace_rec_3();
-    
+
     strcpy(a_string, "         LARL  R9,");
     strcat(a_string, field4a);
     strcpy(wk_remark, " ");
     strcat(wk_remark, field4);
     strcat(wk_remark, " */");
     write_remark();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #17");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #7");
     trace_rec_3();
-    
-    strcpy(a_string, "         CLC   0(5,R6),0(R9)");
+
+    strcpy(a_string, "         CLC   0(3,R9),0(R6)");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #18");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #8");
     trace_rec_3();
     
     strcpy(a_string, "         JLE   L");
@@ -1071,15 +996,60 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     strcat(a_string, wk_strg);
     strcat(a_string, "G");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #19");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #9");
     trace_rec_3();
-   
-    strcpy(a_string, "         JLU   L");
-    strcat(a_string, sv_while);
+
+   strcpy(a_string, "         LARL  R9,C370NWK3");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #20");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #10");
+    trace_rec_3();
+  
+    strcpy(a_string, "         LARL  R8,C370ONE");
+    src_line();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #11");
     trace_rec_3();
     
+    strcpy(a_string, "         AP    0(6,R9),0(6,R8)");
+    src_line();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #12");
+    trace_rec_3();
+
+/*
+    strcpy(a_string, "         LAEY  R6,");
+    strcat(a_string, field6);
+    strcat(a_string, "(R0,R6)");
+    src_line();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #13");
+    trace_rec_3();
+*/
+
+    strcpy(a_string, "         LARL  R9,");
+    strcat(a_string, field3a);
+    strcpy(wk_remark, " ");
+    strcat(wk_remark, field3);
+    strcat(wk_remark, " */");
+    write_remark();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #14");
+    trace_rec_3();
+
+    strcpy(a_string, "         LARL  R8,C370ONE");
+    src_line();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #15");
+    trace_rec_3();
+    
+    strcpy(a_string, "         AP    0(6,R9),0(6,R8)");
+    src_line();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #16");
+    trace_rec_3();
+    
+    strcpy(a_string, "         JLU   L");
+    snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
+    strcat(a_string, wk_strg);
+    strcat(a_string, "F");
+    src_line();
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #17");
+    trace_rec_3();
+
     strcpy(a_string, "L");
     snprintf(wk_strg, sizeof(wk_strg), "%d", rct);
     strcat(a_string, wk_strg);
@@ -1087,7 +1057,7 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     check_length();
     strcat(a_string, "DS    0H");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #21");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #18");
     trace_rec_3();
     
     strcpy(a_string, "         LARL  R9,");
@@ -1096,18 +1066,18 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     strcat(wk_remark, field1);
     strcat(wk_remark, " */");
     write_remark();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #22");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #19");
     trace_rec_3();
     
     strcpy(a_string, "         LARL  R8,C370ZERO");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #23");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #20");
     trace_rec_3();
     work_use_ct[32]++;
 
     strcpy(a_string, "         ZAP   0(6,R9),0(6,R8)");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #24");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #21");
     trace_rec_3();
     
     strcpy(a_string, "L");
@@ -1117,7 +1087,7 @@ void c2_strcmp_3() 					/* xtest = strcmp(array2[pi],gtl_holder	*/
     check_length();
     strcat(a_string, "DS    0H");
     src_line();
-    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #25");
+    strcpy(trace_1, "c2z_strcmp c2_strcmp_3 #22");
     trace_rec_3();
     
     while_array = 1;

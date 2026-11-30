@@ -1460,34 +1460,25 @@ skip_for_2:
       strcpy(a_string, "         LA     R5,");
       strcat(a_string, tfield2);
       src_line();
-      if (puncde == 1) 
-      {
-        strcpy(trace_1, "c2z_for.c c2_for #15");
-        trace_rec_3();
-      }
-
+      strcpy(trace_1, "c2z_for c2_for #15");
+      trace_rec_3();
+      
       strcpy(a_string, "         LARL  R8,");
       strcat(a_string, tfield1a);
       strcpy(wk_remark, " ");
       strcat(wk_remark, tfield1);
       strcat(wk_remark, " */");
       write_remark();
-      if (puncde == 1) 
-      {
-        strcpy(trace_1, "c2z_for.c c2_for #16");
-        trace_rec_3();
-      }
+      strcpy(trace_1, "c2z_for c2_for #16");
+      trace_rec_3();
     }
 
     strcpy(a_string, "         CP    ");
     strcat(a_string, tfield1a);
     src_line();
-    if (puncde == 1) 
-    {
-      strcpy(trace_1, "c2z_for.c c2_for #17");
-      trace_rec_3();
-    }
-
+    strcpy(trace_1, "c2z_for c2_for #17");
+    trace_rec_3();
+    
     strcpy(a_string, "         JNE   ");
     strcat(a_string, while_tag);
     strcat(a_string, "E");
@@ -1710,30 +1701,21 @@ printf("rct = %d p_string = %s",rct,p_string);
         strcat(wk_remark, tfield5);
         strcat(wk_remark, " ");
         write_remark();
-        if (puncde == 1) 
-        {
-          strcpy(trace_1, "c2_for #38");
-          trace_rec_3();
-        }
+        strcpy(trace_1, "c2z.for c2_for #38");
+        trace_rec_3();
       }
 
       strcpy(a_string, "         CP    0(6,R9),0(6,R8)");
       src_line();
-      if (puncde == 1) 
-      {
-        strcpy(trace_1, "c2_for #39");
-        trace_rec_3();
-      }
-
+      strcpy(trace_1, "c2z_for c2_for #39");
+      trace_rec_3();
+      
       strcpy(a_string, "         JLH   ");
       strcat(a_string, sv_for_return);
       strcat(a_string, "E");
       src_line();
-      if (puncde == 1) 
-      {
-        strcpy(trace_1, "c2_for #40");
-        trace_rec_3();
-      }
+      strcpy(trace_1, "c2z_for c2_for #40");
+      trace_rec_3();
     }
 
     if (x11 == 1) 
@@ -1746,11 +1728,8 @@ printf("rct = %d p_string = %s",rct,p_string);
         strcat(wk_remark, tfield3);
         strcat(wk_remark, " */");
         write_remark();
-        if (puncde == 1) 
-        {
-          strcpy(trace_1, "c2_for #41");
-          trace_rec_3();
-        }
+        strcpy(trace_1, "c2z_for c2_for #41");
+        trace_rec_3();
       }
 
       if (fd5_type == 2) 
@@ -1788,30 +1767,21 @@ printf("rct = %d p_string = %s",rct,p_string);
         strcat(wk_remark, tfield5);
         strcat(wk_remark, " ");
         write_remark();
-        if (puncde == 1) 
-        {
-          strcpy(trace_1, "c2_for #43");
-          trace_rec_3();
-        }
+        strcpy(trace_1, "c2z_for c2_for #43");
+        trace_rec_3();
       }
 
       strcpy(a_string, "         CP    0(6,R9),0(6,R8)");
       src_line();
-      if (puncde == 1) 
-      {
-        strcpy(trace_1, "c2_for #44");
-        trace_rec_3();
-      }
-
+      strcpy(trace_1, "c2z_for c2_for #44");
+      trace_rec_3();
+      
       strcpy(a_string, "         JLH   ");
       strcat(a_string, sv_for_return);
       strcat(a_string, "E");
       src_line();
-      if (puncde == 1) 
-      {
-        strcpy(trace_1, "c2_for #45");
-        trace_rec_3();
-      }
+      strcpy(trace_1, "c2z_for c2_for #45");
+      trace_rec_3();
     }
   }
 
