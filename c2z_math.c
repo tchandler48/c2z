@@ -3754,14 +3754,17 @@ void c2_math_5()
 
         strcpy(a_string, "         LARL  R8,");
         strcat(a_string, field2a);
-        strcpy(wk_remark, "/* ");
+        strcpy(wk_remark, " ");
         strcat(wk_remark, field2);
-        write_short();
+        strcat(wk_remark, " */");
+        write_remark();
         strcpy(trace_1, "c2z_math math_5 #2601");
         trace_rec_3();
        
         strcpy(a_string, "         ZAP   0(8,R9),2(4,R8)");
-        strcpy(wk_remark, " a[x] = ch ");
+        strcpy(wk_remark, " ");
+        strcat(wk_remark, "a[x] = ch");
+        strcat(wk_remark, " */");
         write_remark();
         strcpy(trace_1, "c2z_math math_5 #2602");
         trace_rec_3();
@@ -3780,9 +3783,10 @@ void c2_math_5()
 
         strcpy(a_string, "         LARL  R9,");
         strcat(a_string, field1a);
-        strcpy(wk_remark, "/* ");
+        strcpy(wk_remark, " ");
         strcat(wk_remark, field1);
-        write_short();
+        strcat(wk_remark, " */");
+        write_remark();
         strcpy(trace_1, "c2z_math math_5 #2605");
         trace_rec_3();
         
@@ -3805,9 +3809,10 @@ void c2_math_5()
         {
           strcat(a_string, field3a);
         }
-        strcpy(wk_remark, "/* ");
+        strcpy(wk_remark, " ");
         strcat(wk_remark, field3);
-        write_short();
+        strcat(wk_remark, " */");
+        write_remark();
         strcpy(trace_1, "c2z_math math_5 #2608");
         trace_rec_3();
    
@@ -3860,7 +3865,7 @@ void c2_math_5()
         strcpy(trace_1, "c2z_math c2_math_5 #2702");
         trace_rec_3();
     
-        strcpy(a_string, "         LARL  R6,");
+        strcpy(a_string, "         LAEY  R6,");
         strcat(a_string, field1);
         strcpy(wk_remark, " ");
         strcat(wk_remark, field1);
@@ -3954,7 +3959,10 @@ void c2_math_5()
     
         strcpy(a_string, "         LARL  R9,");
         strcat(a_string, field3a);
-        src_line();
+        strcpy(wk_remark, " ");
+        strcat(wk_remark, field3);
+        strcat(wk_remark, " */");
+        write_remark();
         strcpy(trace_1, "c2z_math c2_math_5 #2715");
         trace_rec_3();
     

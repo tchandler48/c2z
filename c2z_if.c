@@ -7551,7 +7551,10 @@ void if_case_10() 						/* if(strcmp(token, "END") == 0)	*/
 
     strcpy(a_string, "         LARL  R8,");
     strcat(a_string, tfield2a);
-    src_line();
+    strcpy(wk_remark, " ");
+    strcat(wk_remark, tfield2);
+    strcat(wk_remark, " */");
+    write_remark();
     strcpy(trace_1, "c2z_if if_case_10 strcmp #1");
     trace_rec_3();
     

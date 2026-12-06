@@ -5956,7 +5956,7 @@ wh_end_7s:
       trace_rec_3();
     }
 
-    strcpy(a_string, "         CP    0(6,R6),0(6,R8)");
+    strcpy(a_string, "         CP    0(6,R6),0(6,R7)");
     src_line();
     strcpy(trace_1, "c2z_while c2_while_7 #220");
     trace_rec_3();
@@ -9365,7 +9365,10 @@ wh_end10s:
     
       strcpy(a_string, "         LARL  R3,");
       strcat(a_string, field1a);
-      src_line();
+      strcpy(wk_remark, " ");
+      strcat(wk_remark, field1);
+      strcat(wk_remark, " */");
+      write_remark();
       strcpy(trace_1, "c2z_while c2_while_10 #31");
       trace_rec_3();
 

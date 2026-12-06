@@ -126,6 +126,7 @@ void c2_goto_label()
     ch = p_string[pi];
   }
   field1[pi2] = '\0';
+printf("c2z_goto #333  field1 = %s\n",field1);
 
   x3 = 0;
   for (I = 0; I < gv_ct; I++) 

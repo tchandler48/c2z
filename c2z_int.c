@@ -3773,7 +3773,9 @@ void c2_int_punch_1()
     trace_rec_3();
     
     strcpy(a_string, "         LARL  R7,C370ZERO");
-    strcpy(wk_remark, " C370ZERO */");
+    strcpy(wk_remark, " ");
+    strcat(wk_remark, "C370ZERO");
+    strcat(wk_remark, " */");
     write_remark();
     strcpy(trace_1, "c2z_int c2_int_punch_1 #2");
     trace_rec_3();

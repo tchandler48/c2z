@@ -297,13 +297,17 @@ printf("goto p_string = %s\n",p_string);
     pi++;
   }
 
+printf("goto #0 ch = %s\n",ch);
   lh = 0;
   while(isdigit(ch))
   {
     gtl_holder[lh] = ch;
-    pi++;
+   
     lh++;
+ 
     ch = p_string[pi];
+printf("goto #0a ch = %s\n",ch);
+    pi++;
   }
   gtl_holder[lh] = '\0';
 
@@ -319,6 +323,8 @@ printf("goto p_string = %s\n",p_string);
     {
        goto end_test;
     }
+
+
   }
 
 end_test:

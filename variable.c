@@ -14,7 +14,7 @@ void parse_let()
   int ivalue;
   int ab_code;
 
-printf("parse_let START\n"):
+printf("parse_let START p_string = %s\n",p_string);
 
   stlen = strlen(p_string);
   pi = e_pos;
@@ -72,20 +72,30 @@ printf("parse_let varname = %s\n",varname);
   {
     pi++;
     pi = iswhite(pi);
+
     ch = p_string[pi];
+printf("ch #1 = %s\n",ch);
+
     pi = get_digit(pi, stlen);
     ch = p_string[pi];
+printf("ch #2 = %s\n",ch);
+
     vi_pos = 0;
  
     while((isdigit(ch) != 0) && (vi_pos <= 5))
     {
       cvalue[vi_pos] = ch;
-      pi++;
       vi_pos++;
       ch = p_string[pi];
+      pi++;
+printf("ch #3 = %s\n",ch);
     }
     cvalue[vi_pos] = '\0';
+printf("cvalue = %s\n",cvalue);
     ivalue = atoi(cvalue);
+printf("ivalue = %d\n",ivalue);
+exit();
+
     iv_stack[ndx] = ivalue;
   }
   else

@@ -10,7 +10,7 @@
 * ************************************************** */
 void c2_plus() 
 {
-  strcpy(trace_1, "c2z.incr c2_plus #1 START");
+  strcpy(trace_1, "c2z­­_incr c2_plus #1 START");
   trace_rec_1();
   
   char *p, *p1, *p2, *p3;

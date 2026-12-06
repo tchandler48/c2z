@@ -9,7 +9,7 @@
 * ************************************************** */
 void c2_close() 
 {
-  strcpy(trace_1, "c2z_close.c c2_close");
+  strcpy(trace_1, "c2z_fclose c2_close");
   trace_rec_1();
   
   int pi;
